@@ -1,5 +1,3 @@
-# Instructions for compiling Clementine from source on Mac and creating a deployable disk image (dmg).
-
 ## Introduction
 
 The method described here uses fink for any tools that aren't directly related to the final clementine binary (such as cmake, libtool, stow, etc.)  Most other dependencies live in Clementine git and are compiled from source.
@@ -35,7 +33,9 @@ Be careful not to install any other dependencies from fink.  If any of the packa
 ## Homebrew setup (for OS X 10.7+)
 
 If you haven't used homebrew before:
-- [Follow the instructions](https://github.com/mxcl/homebrew/wiki/installation).
+ * [Follow the instructions](https://github.com/mxcl/homebrew/wiki/installation).
+
+Then:
 
     brew install cmake gettext intltool pkg-config stow wget autoconf
 
@@ -57,7 +57,8 @@ This will take some time - anywhere from 20 minutes to an hour depending on how 
 
 ## Clementine
 
-- Compile Clementine:
+Compile Clementine:
+
     mkdir bin
     cd bin
     PKG_CONFIG_PATH=/target/lib/pkgconfig:/usr/local/Library/Homebrew/pkgconfig cmake .. \
@@ -76,8 +77,10 @@ This will take some time - anywhere from 20 minutes to an hour depending on how 
         -DQT_QMAKE_EXECUTABLE=/target/bin/qmake
     make
    
-- Copy icon file and resources
+Copy icon file and resources:
+
     make install
 
-- Generate a disk image:
+Generate a disk image:
+
     make dmg
