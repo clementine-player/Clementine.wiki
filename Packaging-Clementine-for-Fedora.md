@@ -1,5 +1,3 @@
-# Packaging Clementine for Fedora
-
 ## Introduction
 
 This guide is for creating the .rpm files that you see on the [downloads page](http://code.google.com/p/clementine-player/downloads/list?q=distro:fedora).  **You probably don't need to do this**.  You can download a Fedora package from the downloads page, or if you want to just compile Clementine yourself see [[Compiling From Source]].
