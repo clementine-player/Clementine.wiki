@@ -13,7 +13,7 @@ Download and install these frameworks:
 
 Download and install the latest version of Xcode from the app store.  Once Xcode is installed, open it, go to the Preferences dialog, click the Downloads tab and install the "Command Line Tools" component.
 
-## Fink setup (for OS X <= 10.6)
+### Fink setup (for OS X <= 10.6)
 
 Fink should be configured to use the unstable repository and to build 64-bit packages.
 
