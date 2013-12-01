@@ -1,7 +1,3 @@
-# A few words about the process of library scanning and rescanning
-
-<wiki:toc max_depth="1" />
-
 # Scanning files and Clementine's database
 
 When you first add a folder to your library in the Preferences dialog, Clementine will scan it and all it's subfolders looking for media files. Every correct media file will get into your library with all of it's metadata, whether the metadata is coming from the media file itself (things like ID3 tags) or from another source like is the case with CUE associated songs.
