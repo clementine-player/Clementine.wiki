@@ -1,5 +1,3 @@
-# Developer documentation for the Clementine network remote
-
 This page explains how the network remote works.
 
 # Connections
