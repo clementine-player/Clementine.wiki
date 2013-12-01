@@ -1,7 +1,3 @@
-# How does handling of unplayable files work in Clementine's case?
-
-<wiki:toc max_depth="2" />
-
 # Dictionary
 
 **valid song** - a song is valid if it exists and is playable
