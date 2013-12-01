@@ -1,5 +1,3 @@
-# Controlling Clementine from the commandline with DBus and MPRIS
-
 # Introduction
 
 Clementine can be controlled remotely over DBus.  [DBus](http://www.freedesktop.org/wiki/Software/dbus) is a message bus that lets applications on Linux talk to each other.  It replaces DCOP that was used by KDE 3 and Amarok 1.4.
