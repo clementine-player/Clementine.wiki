@@ -1,5 +1,3 @@
-# Using your Wii Remote with Clementine
-
 # Introduction
 
 From version 0.5 you can use your [Wii Remote](http://en.wikipedia.org/wiki/Wii_Remote) as a remote control for Clementine.
