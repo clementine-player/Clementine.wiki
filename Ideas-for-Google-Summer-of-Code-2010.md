@@ -1,9 +1,6 @@
-# Ideas for Google Summer of Code 2010
-
 # Status
 
-<table>
-  <tr><td>*This is the ideas page from last year's (2010) Google Summer of Code.  For this year's ideas page, see [</table>
+Clementine wasn't accepted to GSoC as a mentor organisation this year, but we'll keep this list of ideas here anyway for reference.
 
 # Ideas
 
