@@ -1,15 +1,15 @@
-## Introduction
+### Introduction
 
 The method described here uses fink for any tools that aren't directly related to the final clementine binary (such as cmake, libtool, stow, etc.)  Most other dependencies live in Clementine git and are compiled from source.
 
-## Required frameworks
+### Required frameworks
 
 Download and install these frameworks:
 
 - [Growl framework](http://growl.info/downloads#devdownloads)
 - [Sparkle framework](http://sparkle.andymatuschak.org/)
 
-## Xcode
+### Xcode
 
 Download and install the latest version of Xcode from the app store.  Once Xcode is installed, open it, go to the Preferences dialog, click the Downloads tab and install the "Command Line Tools" component.
 
@@ -30,7 +30,7 @@ Then to install all the dependencies:
 Be careful not to install any other dependencies from fink.  If any of the packages that get compiled below are installed with fink **you must remove them or Clementine may link to the wrong versions**.
 
 
-## Homebrew setup (for OS X 10.7+)
+### Homebrew setup (for OS X 10.7+)
 
 If you haven't used homebrew before:
  * [Follow the instructions](https://github.com/mxcl/homebrew/wiki/installation).
@@ -39,7 +39,7 @@ Then:
 
     brew install cmake gettext intltool pkg-config stow wget autoconf
 
-## Compiling dependencies
+### Compiling dependencies
 
 I've gathered up all the source packages that are required for Clementine, and put them in the git repository.  You can [browse them here](http://code.google.com/p/clementine-player/source/list?repo=dependencies).  We're going to check them out into `/src`, and compile each package into `/target`.
 
@@ -55,7 +55,7 @@ Now you're ready to start compiling:
 
 This will take some time - anywhere from 20 minutes to an hour depending on how many processors you have.  Each package will get compiled with -j2, you can change that by editing the Makefile.  You can compile *different packages* in parallel by passing -j when you call make, but I sometimes get the dependencies wrong so it might not always work.
 
-## Clementine
+### Clementine
 
 Compile Clementine:
 
