@@ -1,5 +1,3 @@
-# Packaging Clementine for Ubuntu
-
 ## Introduction
 
 This guide is for creating the .deb files that you see on the [downloads page](http://code.google.com/p/clementine-player/downloads/list?q=distro:ubuntu).  **You probably don't need to do this**.  You can download an Ubuntu package from the downloads page, or if you want to just compile Clementine yourself see [[Compiling From Source]].
