@@ -1,5 +1,3 @@
-# Using remote control functions with Clementine
-
 # Introduction
 
 In the latest Clementine release it is possible to control Clementine from a remote device like an Android Phone.
