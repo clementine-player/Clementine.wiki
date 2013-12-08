@@ -41,12 +41,12 @@ Then:
 
 ### Compiling dependencies
 
-I've gathered up all the source packages that are required for Clementine, and put them in the git repository.  You can [browse them here](http://code.google.com/p/clementine-player/source/list?repo=dependencies).  We're going to check them out into `/src`, and compile each package into `/target`.
+I've gathered up all the source packages that are required for Clementine, and put them in the git repository.  You can [browse them here](https://github.com/clementine-player/Dependencies).  We're going to check them out into `/src`, and compile each package into `/target`.
 
 You can do all this as root, or as a normal user if you chown -R /src and /target.
 
     mkdir -p /src /target/stow
-    git clone https://code.google.com/p/clementine-player.dependencies/ /src
+    git clone https://github.com/clementine-player/Dependencies.git /src
 
 Now you're ready to start compiling:
 
