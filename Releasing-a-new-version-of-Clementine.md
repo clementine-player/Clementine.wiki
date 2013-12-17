@@ -181,10 +181,15 @@ It's usually best to make a release candidate about 1 week before the final rele
 
     You'll need to do this once for each of the PPAs.
 
+- Sign the release for Sparkle
+
+        sign_update.rb clementine-1.1.dmg sparkle_priv.pem
+
+- Update the [sparkle feed](http://data.clementine-player.org/versions)
+
 ## TODO
 
 - Emailing the list and updating the IRC topic
 - Updating kde-apps.org and qt-apps.org
 - Updating freshmeat
-- Signing the OS X binary
-- Updating the OS X and Windows sparkle feeds
+- Updating the Windows sparkle feed
