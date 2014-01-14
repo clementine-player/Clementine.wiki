@@ -57,7 +57,7 @@ You have to do this each time you restart if you're using a chroot, it registers
 
 ### Compiling dependencies
 
-I've gathered up all the source packages that are required for Clementine, and put them in the svn repository.  You can [browse them here](http://code.google.com/p/clementine-player/source/browse/?repo=dependencies).  We're going to check them out into `/src`, and compile each package into `/target` (which is a symlink to `/usr/i586-mingw32msvc`).
+I've gathered up all the source packages that are required for Clementine and put them on Google Drive.  There's a Makefile that downloads and builds them all in git.  You can [browse the build system here](https://github.com/clementine-player/Dependencies) and [the packages themselves here](https://googledrive.com/host/0BxtNs9Rdrjl3U3JtOW5oQ2ctb0k/Build%20dependencies/).  We're going to check out the build system into `/src` (which downloads all the packages for you), and compile each package into `/target` (which is a symlink to `/usr/i586-mingw32msvc`).
 
 You can do all this as root, or as a normal user if you chown -R /src and /target.
 
@@ -69,14 +69,14 @@ If `/usr/i586-mingw32msvc` doesn't exists, just create it.
     mkdir /src /target/stow /target/bin
     ln -s /mingw/i686-w64-mingw32/lib/libgcc_s_sjlj-1.dll /target/bin/
     
-    git clone https://code.google.com/p/clementine-player.dependencies/ /src
+    git clone https://github.com/clementine-player/Dependencies.git /src
 
 Now you're ready to start compiling:
 
     cd /src/windows
     make
 
-This will take some time - anywhere from 20 minutes to an hour depending on how many processors you have.  Each package will get compiled with -j8, you can change that by editing the Makefile.  You can compile *different packages* in parallel by passing -j when you call make, but I sometimes get the dependencies wrong so it might not always work.
+This will take some time - anywhere from 20 minutes to an hour depending on how many processors you have.  Each package will get compiled with -j8, you can change that by editing the Makefile.  You can compile *different packages* in parallel by passing -j when you call make, but we sometimes get the dependencies wrong so it might not always work.
 
 When it's done there will be a `/src/windows/clementine-deps` folder with all the .dlls that get bundled with Clementine.
 
@@ -84,7 +84,7 @@ When it's done there will be a `/src/windows/clementine-deps` folder with all th
 
 Now that we've got all the dependencies this is quite simple:
 
-    git clone https://code.google.com/p/clementine-player/ clementine-player
+    git clone https://github.com/clementine-player/Clementine.git clementine-player
     mkdir clementine-player/bin
     cd clementine-player/bin
     PKG_CONFIG_LIBDIR=/target/lib/pkgconfig \
