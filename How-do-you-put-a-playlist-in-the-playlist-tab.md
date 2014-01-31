@@ -1,1 +1,1 @@
-When I save a playlist, it saves in my home folder. How do I put it in the playlist tab on the left pane? I do't see where tor how to favorite it?
+When I save a playlist, it saves in my home folder. How do I put it in the playlist tab on the left pane? I don't see where or how to "favorite" it? 
