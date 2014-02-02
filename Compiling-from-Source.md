@@ -2,7 +2,7 @@
 
 You probably don't need to compile Clementine yourself. [We already provide downloads](http://www.clementine-player.org/downloads) for Ubuntu, Fedora, Windows and Mac OS X. If you don't want to use one of the above packages, or you want to compile the latest version of Clementine from git, then read on.
 
-The instructions below are for Linux. Compiling for Windows or Mac OS X is a little more complicated.
+The instructions below are for Linux. Compiling for [Windows](https://code.google.com/p/clementine-player/wiki/CompilingFromSourceWindows/) or [Mac OS X](https://code.google.com/p/clementine-player/wiki/CompilingFromSourceMac/) is a little more complicated.
 
 Note that **Slackware** users can use [the build script](http://lassi.hakkerit.fi/slack/clementine/) maintained by Lassi Kojo.
 
