@@ -57,6 +57,12 @@ This will take some time - anywhere from 20 minutes to an hour depending on how 
 
 ### Clementine
 
+The version of clang/libc++ shipped by Apple has a bug causing an infinite loop in Clementine. You can download a working version of clang (3.4+) from [llvm.org](http://llvm.org/releases/download.html). To make cmake use it:
+
+    export CC=clang
+    export CXX=clang++
+    export PATH=/path/to/clang-3.4/bin:$PATH
+
 Compile Clementine:
 
     mkdir bin
