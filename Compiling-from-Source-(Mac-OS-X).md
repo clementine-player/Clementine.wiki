@@ -13,24 +13,7 @@ Download and install these frameworks:
 
 Download and install the latest version of Xcode from the app store.  Once Xcode is installed, open it, go to the Preferences dialog, click the Downloads tab and install the "Command Line Tools" component.
 
-### Fink setup (for OS X <= 10.6)
-
-Fink should be configured to use the unstable repository and to build 64-bit packages.
-
-If you haven't used fink before:
-
-- [Download, bootstrap, and update fink](http://www.finkproject.org/download/srcdist.php).
-- Run `fink configure` and choose answer "y" to enable the unstable tree.
-- Run `fink selfupdate`
-
-Then to install all the dependencies:
-
-    fink install cmake stow autoconf automake1.11 gcc4.2 gettext gettext-tools make pkgconfig unzip libtool14 libtool14-shlibs
-
-Be careful not to install any other dependencies from fink.  If any of the packages that get compiled below are installed with fink **you must remove them or Clementine may link to the wrong versions**.
-
-
-### Homebrew setup (for OS X 10.7+)
+### Homebrew setup
 
 If you haven't used homebrew before:
  * [Follow the instructions](https://github.com/mxcl/homebrew/wiki/installation).
