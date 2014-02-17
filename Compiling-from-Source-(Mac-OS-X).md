@@ -1,6 +1,6 @@
 ### Introduction
 
-The method described here uses fink for any tools that aren't directly related to the final clementine binary (such as cmake, libtool, stow, etc.)  Most other dependencies live in Clementine git and are compiled from source.
+The method described here uses homebrew for any tools that aren't directly related to the final clementine binary (such as cmake, libtool, stow, etc.)  Most other dependencies live in Clementine git and are compiled from source.
 
 ### Required frameworks
 
