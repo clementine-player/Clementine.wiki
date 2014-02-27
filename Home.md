@@ -12,6 +12,5 @@
  * [Portable devices and iPods](https://github.com/clementine-player/Clementine/wiki/Portable-Devices)
  * [Cue sheet support](https://github.com/clementine-player/Clementine/wiki/Cue-Sheet-Support)
  * [Wii remotes](https://github.com/clementine-player/Clementine/wiki/Wii-Remotes)
- * [Remote control](https://github.com/clementine-player/Clementine/wiki/Remote-Control)
- * [Remote control (Developer documentation)](https://github.com/clementine-player/Clementine/wiki/Remote-Control-%28Developer-documentation%29)
+ * [Remote control](https://github.com/clementine-player/Android-Remote/wiki)
  * [Frequently asked questions (FAQ)](https://github.com/clementine-player/Clementine/wiki/Frequently-asked-questions)
