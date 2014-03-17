@@ -57,6 +57,7 @@ Set pulseaudio as default output:
 
     gconftool-2 -t string --set /system/gstreamer/0.10/default/audiosink pulsesink
     gconftool-2 -t string --set /system/gstreamer/0.10/default/audiosrc pulsesrc
+    gconftool-2 -t string --set /system/gstreamer/0.10/default/musicaudiosink pulsesink
 
 This should give you a better audio quality.
 
