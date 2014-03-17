@@ -6,7 +6,7 @@ Note: Building Clementine on the Pi takes a lot of time, around 8 hours.
 ### What you need
   * A [Raspberry Pi](http://www.raspberrypi.org/) obviously
   * At least a 8GB flash card (16GB recommended)
-  * [Raspbian](http://www.raspbian.org/)
+  * [Raspbian](http://www.raspbian.org/). Other distros might work as well.
 
 
 ### Dependencies
