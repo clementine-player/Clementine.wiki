@@ -54,7 +54,7 @@ Raspbian doesn't have gstreamer plugins installed by default, so we have to do t
 
 ### Setting up Clementine
 Start Clementine with `./clementine`. The first start takes quite long as Clementine has to setup the database. After you see the main window, you should disable moodbar generation and glowing. They take too many resources you need for playback.
-For me setting the output plugin to `Audio sink (ALSA)` and output device to `hw:0,0` gave pretty good audio results. An external USB card was even better! I don't recommend using pulseaudio.
+For me setting the output plugin to `Audio sink (ALSA)` and output device to `hw:0,0` gave pretty good audio results. I don't recommend using pulseaudio.
 
 Now you can add your music to your library and listen to it!
 
