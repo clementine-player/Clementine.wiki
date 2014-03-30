@@ -31,6 +31,7 @@ You need CMake and the development packages for these libraries:
 * libspotify (optional, for Spotify support)
 * libqca (optional, for Spotify support)
 * libsparsehash (optional, for Google Drive/Dropbox/Box/Ubuntu One/Skydrive support)
+* libpulse (optional, for choosing output devices)
 
 On Ubuntu you can install everything you need with:
 
@@ -40,7 +41,7 @@ On Ubuntu you can install everything you need with:
         libglew1.5-dev libqjson-dev libgpod-dev libplist-dev \
         libusbmuxd-dev libmtp-dev libcdio-dev \
         protobuf-compiler libprotobuf-dev libqca2-dev libqca2-plugin-ossl \
-        libfftw3-dev libsparsehash-dev libsqlite3-dev
+        libfftw3-dev libsparsehash-dev libsqlite3-dev libpulse-dev
 
 On Fedora:
 
@@ -48,7 +49,8 @@ On Fedora:
         qt-devel cmake gstreamer-devel gstreamer-plugins-base-devel glew-devel \
         libgpod-devel qjson-devel libplist-devel \
         usbmuxd-devel libmtp-devel protobuf-devel protobuf-compiler qca2-devel \
-        llibcdio-devel qca-ossl fftw-devel sparsehash-devel sqlite-devel"
+        llibcdio-devel qca-ossl fftw-devel sparsehash-devel sqlite-devel \
+        pulseaudio-libs-devel"
 
 On openSUSE:
 
@@ -57,7 +59,7 @@ On openSUSE:
         gstreamer-0_10-plugins-base-devel libmtp-devel ligpod-devel \
         libqjson-devel libplist-devel \
         libusbmuxd-devel libcdio-devel fftw3-devel protobuf-devel \
-        libprotobuf-lite6 sqlite-devel
+        libprotobuf-lite6 sqlite-devel libpulse-devel
 
 On Mandriva:
 
