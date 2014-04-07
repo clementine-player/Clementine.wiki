@@ -10,7 +10,9 @@ Download and install these frameworks:
 
 ### Xcode
 
-Download and install the latest version of Xcode from the app store.  Once Xcode is installed, open it, go to the Preferences dialog, click the Downloads tab and install the "Command Line Tools" component.
+Install the command line tools either from within XCode or:
+
+    xcode-select --install
 
 ### Homebrew setup
 
