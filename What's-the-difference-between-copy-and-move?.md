@@ -1,1 +1,0 @@
-I have folders of music. I want to load them into the player so that I can do album art and tags. I don't want to make another "copy" on my hard drive for space reasons. I don't want to "move" the folder either. How do I "load" the songs into the player without making another copy or moving it from where it is? Shouldn't it just link to the files where they sit?
