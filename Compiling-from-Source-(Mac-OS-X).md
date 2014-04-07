@@ -6,7 +6,6 @@ The method described here uses homebrew for any tools that aren't directly relat
 
 Download and install these frameworks:
 
-- [Growl framework](http://growl.info/downloads#devdownloads)
 - [Sparkle framework](http://sparkle.andymatuschak.org/)
 
 ### Xcode
