@@ -2,7 +2,7 @@
 
 ### Introduction
 
-If you don't know what CUE is, you probably don't need to read this. Still, if you'd like to learn what CUE is, a good starting point would be this Wikipedia's article: [http://en.wikipedia.org/wiki/Cue_sheet_(computing)]. Before we start, check out CUEs in action!
+If you don't know what CUE is, you probably don't need to read this. Still, if you'd like to learn what CUE is, a good starting point would be this [Wikipedia article.](http://en.wikipedia.org/wiki/Cue_sheet_(computing)) Before we start, check out CUEs in action!
 
 ----
 
