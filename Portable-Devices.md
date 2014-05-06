@@ -13,7 +13,7 @@ Starting from version 0.5 Clementine has support for iPods, MTP devices (also kn
 
 When you plug in a device it should show up automatically in the Devices tab on the left of the Clementine window.  Double clicking on the device will open it and start searching for songs inside.  You can copy songs to a device by right clicking them in the library or the playlist and selecting *Copy to device*.
 
-http://www.clementine-player.org/screenshots/wiki/devices-small.png
+![](http://www.clementine-player.org/screenshots/wiki/devices-small.png)
 
 # Types of device
 
@@ -59,4 +59,4 @@ On **Linux** Clementine uses either DeviceKit or GIO to detect mass storage devi
 
 Clementine will try to find out what file formats your device can play and automatically convert any songs you try to copy across.  If you want to turn off this behaviour, or change your preferred file format, right click on the device and choose *Device properties...*, then go to the *File formats* tab.
 
-http://www.clementine-player.org/screenshots/wiki/devices-fileformats.png
+![](http://www.clementine-player.org/screenshots/wiki/devices-fileformats.png)
