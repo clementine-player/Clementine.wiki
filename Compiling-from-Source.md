@@ -4,8 +4,6 @@ You probably don't need to compile Clementine yourself. [We already provide down
 
 The instructions below are for Linux. Compiling for [Windows](https://github.com/clementine-player/Clementine/wiki/Compiling-from-Source-(Windows)) or [Mac OS X](https://github.com/clementine-player/Clementine/wiki/Compiling-from-Source-(Mac-OS-X)) is a little more complicated.
 
-Note that **Slackware** users can use [the build script](http://lassi.hakkerit.fi/slack/clementine/) maintained by Lassi Kojo.
-
 ### Prerequisites
 
 You need CMake and the development packages for these libraries:
