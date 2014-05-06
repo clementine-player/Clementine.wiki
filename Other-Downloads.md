@@ -6,8 +6,6 @@
 
 - A **Slackware** build script is available from http://slackbuilds.org/.  Maintained by David Woodfall
 
-- !PiSi packages for **Pardus Linux** are available from http://paketler.pardus-linux.org/P2009-free/, with [build files](http://svn.pardus-linux.org/paketler/P2009-free/clementine/) available separately.  Maintained by Erdem Artan.
-
 - for **Archlinux**, a `$ pacman -S clementine` will suffice, or for lastest svn snapshot it's [available](http://aur.archlinux.org/packages.php?ID=34981) in AUR or just `$ yaourt -S clementine-svn`
 
 - **openSUSE** packages are available from http://software.opensuse.org/download.html?project=multimedia:apps&package=clementine
