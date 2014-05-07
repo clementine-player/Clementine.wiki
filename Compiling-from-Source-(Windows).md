@@ -34,9 +34,12 @@ You can now log into your chroot by running `schroot -c mingw`.  Follow the rest
     apt-get update
     apt-get install yasm cmake qt4-dev-tools stow unzip autoconf libtool \
         bison flex pkg-config gettext libglib2.0-dev intltool wine git-core \
-        sudo texinfo
+        sudo texinfo wget
 
 Install natty's version of libtool from http://old-releases.ubuntu.com/ubuntu/pool/main/libt/libtool/ (get version 2.2.6b)
+
+    wget http://old-releases.ubuntu.com/ubuntu/pool/main/libt/libtool/libtool_2.2.6b-2ubuntu1_i386.deb
+    dpkg -i libtool_2.2.6b-2ubuntu1_i386.deb
 
 ### Installing the compiler
 
