@@ -7,9 +7,7 @@ There are three modes you can choose from:
 
 Modes define which songs will be shown in the library's tree. The alternative modes (non-default ones) are supposed to help you maintain your library.
 
-You can find the mode changer by clicking the 'wrench icon' near library's filter:
-
-http://student.agh.edu.pl/~bara/lib_modes.png
+You can find the mode changer by clicking the 'wrench icon' near library's filter.
 
 ## All Songs Mode
 
@@ -17,9 +15,7 @@ Nothing special to say here - all songs from the library will be visible in libr
 
 You can use all other features of library view (filtering, grouping and the age limit feature) in this mode.
 
-This mode is intended for normal everyday usage:
-
-http://student.agh.edu.pl/~bara/lib_all.png
+This mode is intended for normal everyday usage.
 
 ## Only Duplicates Mode
 
@@ -39,9 +35,7 @@ In this mode only the songs for which the (artist, album, title) tuple is found 
 
 In this mode you can use the grouping and age limit features but you cannot use filtering!
 
-This mode is intended to help you identify those songs which appear more than once on your disk which is a possible waste of space. You can use Clementine's 'Remove from disk' feature to dispose of the unwanted copies:
-
-http://student.agh.edu.pl/~bara/lib_duplicates.png
+This mode is intended to help you identify those songs which appear more than once on your disk which is a possible waste of space. You can use Clementine's 'Remove from disk' feature to dispose of the unwanted copies.
 
 ## Only Untagged Mode
 
@@ -58,6 +52,4 @@ In this mode only the songs which have at least one of the (artist, album, title
 
 In this mode you can use the grouping and age limit features but you cannot use filtering!
 
-This mode is intended to help you identify those songs which will appear in weird places in the library tree view. You can fill their tags using for example the 'edit tags' dialog, and possibly also it's "autocomplete tags" feature:
-
-http://student.agh.edu.pl/~bara/lib_untagged.png
+This mode is intended to help you identify those songs which will appear in weird places in the library tree view. You can fill their tags using for example the 'edit tags' dialog, and possibly also it's "autocomplete tags" feature.
