@@ -43,14 +43,14 @@ Install natty's version of libtool from http://old-releases.ubuntu.com/ubuntu/po
 
 ### Installing the compiler
 
-We use mingw-w64 to compile Clementine.  Download the latest version from [SourceForge](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Automated%20Builds/)
+We use mingw-w64 to compile Clementine.  Download the latest version from [SourceForge](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Automated%20Builds/) (mingw-w32-bin_i686-linux_20130523.tar.bz2 at the time of writing)
 
 Extract it inside the chroot to the **/mingw** directory, and then put it on your `$PATH`:
 
     cd /
     mkdir mingw
     cd mingw
-    tar -xvf mingw-w32-bin_i686-linux_20121015.tar.bz2
+    tar -xvf mingw-w32-bin_i686-linux_20130523.tar.bz2
     chmod +rx /root
     
     export PATH=$PATH:/mingw/bin
