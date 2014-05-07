@@ -15,6 +15,10 @@ It's perfectly fine to compile Clementine on a real Ubuntu system, but you will 
 
 Edit `/var/chroot/mingw/etc/apt/sources.list` and add the `universe restricted multiverse` repositories.
 
+    deb http://archive.ubuntu.com/ubuntu precise universe
+    deb http://archive.ubuntu.com/ubuntu precise restricted
+    deb http://archive.ubuntu.com/ubuntu precise multiverse
+
 Now edit `/etc/schroot/schroot.conf` and add the following section at the bottom:
 
     [mingw]
