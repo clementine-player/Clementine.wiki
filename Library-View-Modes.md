@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 There are three modes you can choose from:
 - all songs mode (the default one)
@@ -11,7 +11,7 @@ You can find the mode changer by clicking the 'wrench icon' near library's filte
 
 http://student.agh.edu.pl/~bara/lib_modes.png
 
-# All songs mode
+## All Songs Mode
 
 Nothing special to say here - all songs from the library will be visible in library's tree. This is the default mode.
 
@@ -21,7 +21,7 @@ This mode is intended for normal everyday usage:
 
 http://student.agh.edu.pl/~bara/lib_all.png
 
-# Only duplicates mode
+## Only Duplicates Mode
 
 In this mode only the songs for which the (artist, album, title) tuple is found more than once in the library will be shown. The feature is case sensitive which means:
 
@@ -43,7 +43,7 @@ This mode is intended to help you identify those songs which appear more than on
 
 http://student.agh.edu.pl/~bara/lib_duplicates.png
 
-# Only untagged mode
+## Only Untagged Mode
 
 In this mode only the songs which have at least one of the (artist, album, title) tags empty will be shown. For example:
 
