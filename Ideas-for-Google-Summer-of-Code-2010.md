@@ -61,4 +61,4 @@ There are a couple of other applications available that will automatically fix u
 
 ### Other Ideas
 
-The ideas above are by no means exhaustive - we'd welcome new suggestions that we haven't thought of before!  If you need some inspiration check out the [http://code.google.com/p/clementine-player/issues/list issues list](GSoC2011Ideas].*</td></tr>) or the [TODO list in SVN](http://code.google.com/p/clementine-player/source/browse/trunk/TODO).  If nothing there sounds interesting then feel free to suggest your favourite feature from another music player :-)
+The ideas above are by no means exhaustive - we'd welcome new suggestions that we haven't thought of before!  If you need some inspiration check out the [issues list](https://github.com/clementine-player/Clementine/issues?page=1&state=open) or the [TODO list in SVN](http://code.google.com/p/clementine-player/source/browse/trunk/TODO).  If nothing there sounds interesting then feel free to suggest your favourite feature from another music player :-)
