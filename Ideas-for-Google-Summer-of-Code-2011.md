@@ -1,14 +1,14 @@
-# Status
+## Status
 
 Clementine wasn't accepted to GSoC as a mentor organisation this year, but we'll keep this list of ideas here anyway for reference.
 
-# Ideas
+## Ideas
 
 Here are some ideas that we've thought up that are about the right size for students to take on over the summer.  Keep in mind that these are only suggestions - we'd love someone to come up with some entirely new feature we hadn't thought of before!
 
 All ideas below will require some knowledge of C++.  An indication of the types of additional skills involved is given beneath each idea.  These are not necessarily requirements - the whole idea of Summer of Code is to give you experience in technologies you've never used before, so you should be able to learn what you need as you go.
 
-## How to apply
+### How to apply
 
 The list of GSoC mentoring organisations hasn't been announced yet ([see the timelime](http://www.google-melange.com/document/show/gsoc_program/google/gsoc2011/timeline)) but if you think you might be interested in applying:
 
@@ -181,6 +181,6 @@ This is quite a big project so we'd be happy to accept proposals that tackled on
 | --- | --- | --- |
 | Hard | Networking, Library, C++ object orientation | [issue 34](https://github.com/clementine-player/Clementine/issues#issue/34) |
 
-# Other ideas
+## Other ideas
 
 The ideas above are by no means exhaustive - we'd welcome new suggestions that we haven't thought of before!  If you need some inspiration check out the [issues list](http://code.google.com/p/clementine-player/issues/list).  If nothing there sounds interesting then feel free to suggest your favourite feature from another music player :-)
