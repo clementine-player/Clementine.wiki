@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 From version 0.5 you can use your [Wii Remote](http://en.wikipedia.org/wiki/Wii_Remote) as a remote control for Clementine.
 
@@ -6,7 +6,7 @@ This guide explains how to install and configure Wiimotedev to let Clementine se
 
 For now this guide only works on **Linux**.
 
-# Details
+## Details
 
 - Download the [latest stable version of wiimotedev-daemon](http://code.google.com/p/wiimotedev/downloads/list)
 - Extract the tarball and compile and install wiimotedev.  Swap `ubuntu` below for your distro: either `debian`, `gentoo`, `slackware`, or `ubuntu`.
