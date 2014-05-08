@@ -1,8 +1,8 @@
-# Introduction
+## Introduction
 
 These instructions are intended for Clementine developers who want to release a new version to the public.  If you just want to build Clementine from source, look at the CompilingFromSource page.
 
-# Release candidate
+## Release candidate
 
 It's usually best to make a release candidate about 1 week before the final release.
 
@@ -67,13 +67,13 @@ It's usually best to make a release candidate about 1 week before the final rele
 
         Clementine 1.1 Release Candidate out | http://code.google.com/p/clementine-player/downloads/list
 
-# During the release candidate phase
+## During the release candidate phase
 
 - If any major bugs are found (or you have a new idea for nyanalyzer cat), make commits to master and then cherry-pick them across to the branch by:
 
         git cherry-pick -x [revision]
 
-# Final release
+## Final release
 
 - At the end of the release candidate phase you should update the Changelog file with any changes that were done in master and then cherry-picked into the release branch.  You should make this change to the Changelog in master and then cherry-pick it across, just like a normal bugfix.
 
