@@ -8,4 +8,4 @@
 
 - for **Archlinux**, a `$ pacman -S clementine` will suffice, or for lastest svn snapshot it's [available](http://aur.archlinux.org/packages.php?ID=34981) in AUR or just `$ yaourt -S clementine-svn`
 
-- **openSUSE** packages are available from http://software.opensuse.org/download.html?project=multimedia:apps&package=clementine
+- **openSUSE** packages are [available.](http://software.opensuse.org/download.html?project=multimedia:apps&package=clementine)
