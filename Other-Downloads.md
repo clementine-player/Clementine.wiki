@@ -2,7 +2,7 @@
 
 ## Third party downloads
 
-- A **Slackware** build script is available from http://slackbuilds.org/.  Maintained by David Woodfall
+- **Slackware** a build script maintained by David Woodfall is available from [slackbuilds.org.](http://slackbuilds.org/repository/14.1/audio/clementine/)
 
 - for **Archlinux**, a `$ pacman -S clementine` will suffice, or for lastest svn snapshot it's [available](http://aur.archlinux.org/packages.php?ID=34981) in AUR or just `$ yaourt -S clementine-svn`
 
