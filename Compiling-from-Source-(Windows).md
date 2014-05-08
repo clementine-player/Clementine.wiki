@@ -1,8 +1,8 @@
-### Overview
+## Overview
 
 The method described here uses MinGW to cross-compile from an Ubuntu host system.
 
-### Making a chroot
+## Making a chroot
 
 It's perfectly fine to compile Clementine on a real Ubuntu system, but you will end up installing files all over your system so it might be preferable to set up a *chroot* first.  Full instructions can be found on the [DebootstrapChroot](https://wiki.ubuntu.com/DebootstrapChroot) page on the Ubuntu wiki, but here's an outline:
 
@@ -29,7 +29,7 @@ Now edit `/etc/schroot/schroot.conf` and add the following section at the bottom
 
 You can now log into your chroot by running `schroot -c mingw`.  Follow the rest of this guide inside the chroot.
 
-### Installing the build tools
+## Installing the build tools
 
     apt-get update
     apt-get install yasm cmake qt4-dev-tools stow unzip autoconf libtool \
@@ -41,7 +41,7 @@ Install natty's version of libtool from http://old-releases.ubuntu.com/ubuntu/po
     wget http://old-releases.ubuntu.com/ubuntu/pool/main/libt/libtool/libtool_2.2.6b-2ubuntu1_i386.deb
     dpkg -i libtool_2.2.6b-2ubuntu1_i386.deb
 
-### Installing the compiler
+## Installing the compiler
 
 We use mingw-w64 to compile Clementine.  Download the latest version from [SourceForge](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Automated%20Builds/) (mingw-w32-bin_i686-linux_20130523.tar.bz2 at the time of writing)
 
@@ -55,14 +55,14 @@ Extract it inside the chroot to the **/mingw** directory, and then put it on you
     
     export PATH=$PATH:/mingw/bin
 
-### Setting up wine
+## Setting up wine
 
 You have to do this each time you restart if you're using a chroot, it registers .exe files as being executable:
 
     mount binfmt_misc -t binfmt_misc /proc/sys/fs/binfmt_misc 
     echo ':DOSWin:M::MZ::/usr/bin/wine:' > /proc/sys/fs/binfmt_misc/register
 
-### Compiling dependencies
+## Compiling dependencies
 
 I've gathered up all the source packages that are required for Clementine and put them on Google Drive.  There's a Makefile that downloads and builds them all in git.  You can [browse the build system here](https://github.com/clementine-player/Dependencies) and [the packages themselves here](https://googledrive.com/host/0BxtNs9Rdrjl3U3JtOW5oQ2ctb0k/Build%20dependencies/).  We're going to check out the build system into `/src` (which downloads all the packages for you), and compile each package into `/target` (which is a symlink to `/usr/i586-mingw32msvc`).
 
@@ -87,7 +87,7 @@ This will take some time - anywhere from 20 minutes to an hour depending on how 
 
 When it's done there will be a `/src/windows/clementine-deps` folder with all the .dlls that get bundled with Clementine.
 
-### Compiling Clementine
+## Compiling Clementine
 
 Now that we've got all the dependencies this is quite simple:
 
@@ -104,7 +104,7 @@ Now that we've got all the dependencies this is quite simple:
 
 If you're lucky there should be a `bin/clementine.exe`
 
-### Making the installer
+## Making the installer
 
 Creating the windows installer requires nsis:
 
