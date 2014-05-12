@@ -89,11 +89,3 @@ Keep in mind though that while you'll be able to load a CUE + invalid song pair 
 ### Encoding
 
 Unfortunately the CUE sheet standard is not specifying an encoding. There's a SLIGHT chance that Clementine will recognize any encoding out there... but if you don't want to see any weird characters in your tags, please convert all your CUEs to UTF because UTF (UTF-8 for example) is the only encoding family that's fully supported.
-
-### Updating from Clementine 0.6 or earlier
-
-When upgrading from version 0.6 or earlier, Clementine will require a full library rescan to see your CUEs. The fact will be detected by the player and it will provide you with a handy dialog during the update:
-
-http://student.agh.edu.pl/~bara/rescan_notice.png
-
-If you won't decide to do a full library rescan at this moment, remember to do it later using the "Do a full library rescan" option from the "Tools" menu!
