@@ -27,7 +27,7 @@ Then:
 
 I've gathered up all the source packages that are required for Clementine, and put them in the git repository.  You can [browse them here](https://github.com/clementine-player/Dependencies).  We're going to check them out into `/src`, and compile each package into `/target`.
 
-You can do all this as root, or as a normal user if you chown -R /src and /target.
+You can do all this as root, or as a normal user if you `chown -R /src and /target.`
 
     mkdir -p /src /target/stow
     git clone https://github.com/clementine-player/Dependencies.git /src
