@@ -1,6 +1,6 @@
 ## Overview
 
-The method described here uses MinGW to cross-compile from an Ubuntu host system.
+The method described here uses [MinGW](http://www.mingw.org) to cross-compile from an Ubuntu host system.
 
 ## Making a chroot
 
