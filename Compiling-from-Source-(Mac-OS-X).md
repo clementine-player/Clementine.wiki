@@ -8,13 +8,13 @@ Download and install these frameworks:
 
 - [Sparkle framework](http://sparkle.andymatuschak.org/)
 
-### Xcode
+## Xcode
 
 Install the command line tools either from within XCode or:
 
     xcode-select --install
 
-### Homebrew setup
+## Homebrew setup
 
 If you haven't used homebrew before:
  * [Follow the instructions](https://github.com/mxcl/homebrew/wiki/installation).
@@ -71,6 +71,6 @@ Copy icon file and resources:
 
     make install
 
-Create a `.dmg` disk image:
+Generate a disk image:
 
     make dmg
