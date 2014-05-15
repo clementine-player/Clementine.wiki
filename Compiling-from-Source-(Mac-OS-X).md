@@ -71,6 +71,6 @@ Copy icon file and resources:
 
     make install
 
-Generate a disk image:
+Create a `.dmg` disk image:
 
     make dmg
