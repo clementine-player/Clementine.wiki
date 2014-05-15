@@ -2,19 +2,19 @@
 
 The method described here uses homebrew for any tools that aren't directly related to the final clementine binary (such as cmake, libtool, stow, etc.)  Most other dependencies live in Clementine git and are compiled from source.
 
-## Required frameworks
+## Requirements
 
 Download and install these frameworks:
 
 - [Sparkle framework](http://sparkle.andymatuschak.org/)
 
-## Xcode
+### Xcode
 
 Install the command line tools either from within XCode or:
 
     xcode-select --install
 
-## Homebrew setup
+### Homebrew
 
 If you haven't used homebrew before:
  * [Follow the instructions](https://github.com/mxcl/homebrew/wiki/installation).
