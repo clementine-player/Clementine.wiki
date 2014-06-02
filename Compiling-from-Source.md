@@ -39,7 +39,8 @@ On Ubuntu you can install everything you need with:
         libglew1.5-dev libqjson-dev libgpod-dev libplist-dev \
         libusbmuxd-dev libmtp-dev libcdio-dev \
         protobuf-compiler libprotobuf-dev libqca2-dev libqca2-plugin-ossl \
-        libfftw3-dev libsparsehash-dev libsqlite3-dev libpulse-dev
+        libfftw3-dev libsparsehash-dev libsqlite3-dev libpulse-dev \
+        libqtwebkit-dev
 
 On Fedora:
 
@@ -48,7 +49,7 @@ On Fedora:
         libgpod-devel qjson-devel libplist-devel \
         usbmuxd-devel libmtp-devel protobuf-devel protobuf-compiler qca2-devel \
         llibcdio-devel qca-ossl fftw-devel sparsehash-devel sqlite-devel \
-        pulseaudio-libs-devel"
+        pulseaudio-libs-devel libqtwebkit-dev"
 
 On openSUSE:
 
@@ -57,7 +58,7 @@ On openSUSE:
         gstreamer-0_10-plugins-base-devel libmtp-devel ligpod-devel \
         libqjson-devel libplist-devel \
         libusbmuxd-devel libcdio-devel fftw3-devel protobuf-devel \
-        libprotobuf-lite6 sqlite-devel libpulse-devel
+        libprotobuf-lite6 sqlite-devel libpulse-devel libqtwebkit-dev
 
 On Mandriva:
 
@@ -65,7 +66,7 @@ On Mandriva:
         liblastfm-devel libgstreamer-devel libgstreamer-plugins-base-devel \
         libglew-devel libqjson-devel libgpod-devel \
         libplist-devel libmtp-devel libusbmuxd-devel qt4-linguist libcdio-devel \
-        fftw3-devel sqlite-devel"
+        fftw3-devel sqlite-devel libqtwebkit-dev"
 
 On Pardus:
 
