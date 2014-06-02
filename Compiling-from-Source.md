@@ -77,6 +77,16 @@ On Pardus:
         libxml2-devel libusb-devel glib2-devel sqlite-devel \
         libcdio-devel libX11-devel kernel-headers zlib-devel fftw3-devel
 
+On Gentoo:
+
+Gentoo provides a `clementine-9999` ebuild. You need to allow it to be installed via `package.keywords`/`package.unmask` then install it (all steps are done as root or with sudo):
+
+1. `mkdir -p /etc/portage/package.keywords /etc/portage/package.unmask`
+2. `echo 'media-sound/clementine **' >> /etc/portage/package.keywords/clementine`
+3. `echo 'media-sound/clementine' >> /etc/portage/package.unmask/clementine`
+4. Set up USE flags for Clementine in `/etc/portage/package.use/`. Available: `cdda dbus lastfm mms mtp udev wiimote ayatana debug googledrive ios ipod moodbar projectm`
+4. `emerge --ask --verbose media-sound/clementine`
+
 ## Compiling
 
 This is the easy bit!
