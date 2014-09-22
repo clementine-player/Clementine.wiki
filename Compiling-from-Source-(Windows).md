@@ -31,6 +31,7 @@ Ubuntu Trusty and above don't create a `chroot` group by default.  You might nee
 
     sudo groupadd -r chroot
     sudo usermod -a -G chroot $USER
+    newgrp chroot
 
 You can now log into your chroot by running `schroot -c mingw`.  Follow the rest of this guide inside the chroot.
 
