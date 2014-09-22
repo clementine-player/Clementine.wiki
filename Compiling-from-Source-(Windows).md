@@ -27,6 +27,11 @@ Now edit `/etc/schroot/schroot.conf` and add the following section at the bottom
     groups=chroot
     personality=linux32
 
+Ubuntu Trusty and above don't create a `chroot` group by default.  You might need to create this group and add yourself to it:
+
+    sudo groupadd -r chroot
+    sudo usermod -a -G chroot $USER
+
 You can now log into your chroot by running `schroot -c mingw`.  Follow the rest of this guide inside the chroot.
 
 ## Installing the build tools
