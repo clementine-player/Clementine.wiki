@@ -35,7 +35,7 @@ On Ubuntu you can install everything you need with:
 
     sudo apt-get install liblastfm-dev libtag1-dev gettext libboost-dev \
         libboost-serialization-dev libqt4-dev qt4-dev-tools libqt4-opengl-dev \
-        cmake libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev \
+        cmake libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev \
         libglew1.5-dev libqjson-dev libgpod-dev libplist-dev \
         libusbmuxd-dev libmtp-dev libcdio-dev \
         protobuf-compiler libprotobuf-dev libqca2-dev libqca2-plugin-ossl \
@@ -54,8 +54,8 @@ On Fedora:
 On openSUSE:
 
     sudo zypper install cmake libqt4-devel gcc gcc-c++ boost-devel liblastfm-devel \
-        gettext-tools glew-devel taglib-devel gstreamer-0_10-devel \
-        gstreamer-0_10-plugins-base-devel libmtp-devel ligpod-devel \
+        gettext-tools glew-devel taglib-devel gstreamer-1_0-devel \
+        gstreamer-1_0-plugins-base-devel libmtp-devel ligpod-devel \
         libqjson-devel libplist-devel \
         libusbmuxd-devel libcdio-devel fftw3-devel protobuf-devel \
         libprotobuf-lite6 sqlite-devel libpulse-devel libqtwebkit-dev
