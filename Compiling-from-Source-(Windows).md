@@ -27,7 +27,7 @@ Now edit `/etc/schroot/schroot.conf` and add the following section at the bottom
     groups=chroot
     personality=linux32
 
-Ubuntu Trusty and above don't create a `chroot` group by default.  You might need to create this group and add yourself to it:
+Ubuntu Trusty (on the host OS - the one with the schroot binary) and above don't create a `chroot` group by default.  You might need to create this group and add yourself to it:
 
     sudo groupadd -r chroot
     sudo usermod -a -G chroot $USER
