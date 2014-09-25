@@ -98,7 +98,6 @@ When it's done there will be a `/src/windows/clementine-deps` folder with all th
 Now that we've got all the dependencies this is quite simple:
 
     git clone https://github.com/clementine-player/Clementine.git clementine-player
-    mkdir clementine-player/bin
     cd clementine-player/bin
     PKG_CONFIG_LIBDIR=/target/lib/pkgconfig \
         cmake .. \
