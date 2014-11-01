@@ -56,6 +56,10 @@ On Fedora:
         llibcdio-devel qca-ossl fftw-devel sparsehash-devel sqlite-devel \
         pulseaudio-libs-devel libqtwebkit-dev sha2-devel"
 
+You can also optionally install ccache, to speed up compilation in some cases.
+On Ubuntu:
+    sudo apt-get install ccache
+
 ## Compiling
 
 This is the easy bit!
