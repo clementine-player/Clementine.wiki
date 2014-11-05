@@ -53,7 +53,7 @@ On Fedora:
         qt-devel cmake gstreamer1-devel gstreamer1-plugins-base-devel glew-devel \
         libgpod-devel qjson-devel libplist-devel \
         usbmuxd-devel libmtp-devel protobuf-devel protobuf-compiler qca2-devel \
-        llibcdio-devel qca-ossl fftw-devel sparsehash-devel sqlite-devel \
+        libcdio-devel qca-ossl fftw-devel sparsehash-devel sqlite-devel \
         pulseaudio-libs-devel libqtwebkit-dev sha2-devel"
 
 You can also optionally install ccache, to speed up compilation in some cases.
