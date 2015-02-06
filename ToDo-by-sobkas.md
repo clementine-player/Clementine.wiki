@@ -6,8 +6,8 @@
 
 ### Try to squeeze it before next release: ###
 * Use standard/packaged libraries instead of less widely used ones
-* A QT5 port?
+* A QT5 port(I will try to help if someone is doing it)?
 
 ### After new release: ###
-* A QT5 port for sure
+* A QT5 port for sure (A good time to learn more about qt...)
 * Purge the use of the little libraries, make use of qt5 functionality instead
