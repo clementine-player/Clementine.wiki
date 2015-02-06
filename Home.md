@@ -15,3 +15,6 @@
  * [Wii remotes](https://github.com/clementine-player/Clementine/wiki/Wii-Remotes)
  * [Remote control](https://github.com/clementine-player/Android-Remote/wiki)
  * [Frequently asked questions (FAQ)](https://github.com/clementine-player/Clementine/wiki/Frequently-asked-questions)
+
+### ToDo ###
+* [sobkas]
