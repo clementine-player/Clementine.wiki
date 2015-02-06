@@ -3,6 +3,7 @@
 * Rewrite organise and transcode functionality like podcast downloader and deleter
 * Learn how to use NewClosure(or someone should write a doc for it)
 * A way to completely disable spotify
+* Do something about having to "start clementine twice" problem
 
 ### Try to squeeze it before next release: ###
 * Use standard/packaged libraries instead of less widely used ones
