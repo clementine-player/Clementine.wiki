@@ -17,4 +17,4 @@
  * [Frequently asked questions (FAQ)](https://github.com/clementine-player/Clementine/wiki/Frequently-asked-questions)
 
 ### ToDo ###
-* [sobkas]
+* [sobkas](https://github.com/clementine-player/Clementine/wiki/ToDo-by-sobkas)
