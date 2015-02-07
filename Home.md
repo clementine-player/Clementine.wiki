@@ -18,3 +18,4 @@
 
 ### ToDo ###
 * [sobkas](https://github.com/clementine-player/Clementine/wiki/ToDo-by-sobkas)
+* [QT5 port](https://github.com/clementine-player/Clementine/wiki/QT5-port)
