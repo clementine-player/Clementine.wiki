@@ -7,6 +7,7 @@
 * A way to set number of podcasts downloaded at the same time
 * use PodcastDownloader:: instead of PodcastDownload::
 * remove debian subdirectory, clashes with my own
+* a better way to display info about podcasts and their episodes
 
 ### Try to squeeze it before next release: ###
 * Use standard/packaged libraries instead of less widely used ones
