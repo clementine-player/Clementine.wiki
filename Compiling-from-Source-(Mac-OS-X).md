@@ -64,6 +64,7 @@ Compile Clementine:
         -DLASTFM_LIBRARIES=/target/lib/liblastfm.dylib \
         -DFFTW3_DIR=/target \
         -DCMAKE_INCLUDE_PATH=/target/include \
+        -DCMAKE_LIBRARY_PATH=/target/lib \
         -DQT_QMAKE_EXECUTABLE=/target/bin/qmake
     make
    
