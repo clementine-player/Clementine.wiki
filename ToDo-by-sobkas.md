@@ -9,6 +9,7 @@
 * remove debian subdirectory, clashes with my own
 * a better way to display info about podcasts and their episodes
 * eliminate use of ProcessSomeFiles and similar
+* a better way to inform users about active tasks, lower bar overflows with them when more than few are running
 
 ### Try to squeeze it before next release: ###
 * Use standard/packaged libraries instead of less widely used ones
