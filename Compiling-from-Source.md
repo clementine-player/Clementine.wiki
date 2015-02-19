@@ -45,7 +45,7 @@ On Ubuntu you can install everything you need with:
         libusbmuxd-dev libmtp-dev libcdio-dev \
         protobuf-compiler libprotobuf-dev libqca2-dev libqca2-plugin-ossl \
         libfftw3-dev libsparsehash-dev libsqlite3-dev libpulse-dev \
-        libqtwebkit-dev
+        libqtwebkit-dev libechonest-dev
 
 On Fedora:
 
