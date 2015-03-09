@@ -11,6 +11,7 @@
 * eliminate use of ProcessSomeFiles and similar
 * a better way to inform users about active tasks, lower bar overflows with them when more than few are running
 * set track number for episode so it can be sorted by it
+* get rid of QXmlStreamReader
 
 ### Try to squeeze it before next release: ###
 * Use standard/packaged libraries instead of less widely used ones
