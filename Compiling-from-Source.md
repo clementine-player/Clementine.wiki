@@ -66,7 +66,6 @@ On Ubuntu:
 
 This is the easy bit!
 
-    mkdir bin
     cd bin
     cmake ../
     make
