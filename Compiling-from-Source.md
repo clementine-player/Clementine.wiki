@@ -28,7 +28,7 @@ You need CMake and the development packages for these libraries:
 * libgio (optional, for various device support)
 * libcdio (optional, for CD support)
 * libspotify (optional, for Spotify support)
-* libqca (optional, for Spotify support)
+* libcrypto++ (optional, for Spotify support)
 * libsparsehash (optional, for Google Drive/Dropbox/Box/Ubuntu One/Skydrive support)
 * libpulse (optional, for choosing output devices)
 
@@ -44,7 +44,7 @@ On Ubuntu you can install everything you need with:
         cmake libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev \
         libglew1.5-dev libqjson-dev libgpod-dev libplist-dev \
         libusbmuxd-dev libmtp-dev libcdio-dev \
-        protobuf-compiler libprotobuf-dev libqca2-dev libqca2-plugin-ossl \
+        protobuf-compiler libprotobuf-dev libcrypto++-dev \
         libfftw3-dev libsparsehash-dev libsqlite3-dev libpulse-dev \
         libqtwebkit-dev libechonest-dev libchromaprint-dev
 
@@ -53,7 +53,7 @@ On Fedora:
     su -c "yum install gcc-c++ liblastfm-devel taglib-devel gettext boost-devel \
         qt-devel cmake gstreamer1-devel gstreamer1-plugins-base-devel glew-devel \
         libgpod-devel qjson-devel libplist-devel \
-        usbmuxd-devel libmtp-devel protobuf-devel protobuf-compiler qca2-devel \
+        usbmuxd-devel libmtp-devel protobuf-devel protobuf-compiler cryptopp-devel \
         libcdio-devel qca-ossl fftw-devel sparsehash-devel sqlite-devel \
         pulseaudio-libs-devel libqtwebkit-dev sha2-devel libchromaprint-dev"
 
