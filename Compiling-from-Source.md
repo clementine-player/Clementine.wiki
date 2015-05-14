@@ -13,6 +13,7 @@ You need CMake and the development packages for these libraries:
 * libgstreamer
 * libgstreamer-plugins-base
 * liblastfm
+* libglib2.0
 * Qt 4
 * taglib
 * libfftw3 or libchromaprint
