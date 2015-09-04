@@ -21,7 +21,7 @@ If you haven't used homebrew before:
 
 Then:
 
-    brew install cmake gettext intltool pkg-config stow wget autoconf xz
+    brew install bison cmake gettext intltool pkg-config stow wget autoconf xz
 
 ## Compiling dependencies
 
