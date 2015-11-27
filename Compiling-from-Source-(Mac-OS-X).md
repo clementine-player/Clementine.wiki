@@ -67,6 +67,9 @@ Compile Clementine:
         -DCMAKE_LIBRARY_PATH=/target/lib \
         -DQT_QMAKE_EXECUTABLE=/target/bin/qmake
     make
+
+If you wish to have debug symbols, also add:
+    -DCMAKE_BUILD_TYPE=Debug
    
 Copy icon file and resources:
 
