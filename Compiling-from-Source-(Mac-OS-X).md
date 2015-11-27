@@ -69,6 +69,7 @@ Compile Clementine:
     make
 
 If you wish to have debug symbols, also add:
+
     -DCMAKE_BUILD_TYPE=Debug
    
 Copy icon file and resources:
