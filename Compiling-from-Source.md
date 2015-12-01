@@ -39,7 +39,7 @@ On Precise (12.04) or older you'll need to add a PPA to get packages for gstream
     sudo add-apt-repository ppa:gstreamer-developers/ppa
     sudo apt-get update
 
-On Ubuntu(and probably Debian) you can install everything you need with:
+On Ubuntu (and probably Debian) you can install everything you need with:
 
     sudo apt-get install liblastfm-dev libtag1-dev gettext libboost-dev \
         libboost-serialization-dev libqt4-dev qt4-dev-tools libqt4-opengl-dev \
