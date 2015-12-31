@@ -48,7 +48,7 @@ It's usually best to make a release candidate about 1 week before the final rele
 
 - Gather all the binary and source packages together into one directory on your local machine.  Buildbot will put the binary packages you told it to build into http://builds.clementine-player.org/
 
-- [https://github.com/clementine-player/Clementine/releases/new](Create a new release on github) and upload all the packages you downloaded before.
+- [Create a new release on github](https://github.com/clementine-player/Clementine/releases/new) and upload all the packages you downloaded before.
 
 - Send an email to the mailing list to announce the release candidate.  You should include a short summary of the major features and link readers to the full changelog and the downloads page.  For example: https://groups.google.com/forum/?fromgroups=#!topic/clementine-player/3jPLPYKVuAU
 
