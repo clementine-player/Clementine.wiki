@@ -31,7 +31,7 @@ You need CMake and the development packages for these libraries:
 * libcdio (optional, for CD support)
 * libspotify (optional, for Spotify support)
 * libcrypto++ (optional, for Spotify support)
-* libsparsehash (optional, for Google Drive/Dropbox/Box/Ubuntu One/Skydrive support)
+* libsparsehash (optional, for Google Drive/Dropbox/Box/Skydrive support)
 * libpulse (optional, for choosing output devices)
 
 On Precise (12.04) or older you'll need to add a PPA to get packages for gstreamer 1.0:
