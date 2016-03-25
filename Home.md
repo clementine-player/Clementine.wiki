@@ -14,6 +14,7 @@
  * [Cue sheet support](https://github.com/clementine-player/Clementine/wiki/Cue-Sheet-Support)
  * [Wii remotes](https://github.com/clementine-player/Clementine/wiki/Wii-Remotes)
  * [Remote control](https://github.com/clementine-player/Android-Remote/wiki)
+ * [Using custom icon sets](https://github.com/clementine-player/Clementine/wiki/Using-custom-icon-sets)
  * [Frequently asked questions (FAQ)](https://github.com/clementine-player/Clementine/wiki/Frequently-asked-questions)
 
 ### ToDo ###
