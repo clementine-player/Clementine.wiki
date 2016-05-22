@@ -27,7 +27,7 @@ Start Clementine with `./clementine`. The first start takes quite long as Clemen
 
 Now you can add your music to your library and listen to it!
 
-Note: Clementine is quite slow on the Raspberry Pi 1, so be patient when using it. Clementine Remote works very well on the Raspberry Pi. Perfomance on the Raspberry Pi 2 or 3 should be much better.# 
+Note: Clementine is quite slow on the Raspberry Pi 1, so be patient when using it. Clementine Remote works very well on the Raspberry Pi. Perfomance on the Raspberry Pi 2 or 3 should be much better.
 
 ## Spotify
 Download and libspotify 12.1.103 beta from [here](https://developer.spotify.com/technologies/libspotify/)
