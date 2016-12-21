@@ -1,72 +1,34 @@
 ## Introduction
 
-The method described here uses homebrew for any tools that aren't directly related to the final clementine binary (such as cmake, libtool, stow, etc.)  Most other dependencies live in Clementine git and are compiled from source.
+Compiling all of Clementine's dependencies for OS X is a painful process so the supported method is to use a Linux Docker Container to cross-compile. The [clementine/mac](https://hub.docker.com/r/clementine/mac/) image is prebuilt with all the dependencies necessary to build Clementine.
 
-## Requirements
+If you're not familiar with Docker, start [here](https://docs.docker.com/engine/getstarted/).
 
-Download and install these frameworks:
+## Starting the docker container
 
-- [Sparkle framework](http://sparkle.andymatuschak.org/)
-
-### Xcode
-
-Install the command line tools either from within XCode or:
-
-    xcode-select --install
-
-### Homebrew
-
-If you haven't used homebrew before:
- * [Follow the instructions](https://github.com/mxcl/homebrew/wiki/installation).
-
-Then:
-
-    brew install bison cmake gettext intltool pkg-config stow wget autoconf xz
-
-## Compiling dependencies
-
-I've gathered up all the source packages that are required for Clementine, and put them in the git repository.  You can [browse them here](https://github.com/clementine-player/Dependencies).  We're going to check them out into `/src`, and compile each package into `/target`.
-
-You can do all this as root, or as a normal user if you `chown -R /src and /target.`
-
-    mkdir -p /src /target/stow
-    git clone https://github.com/clementine-player/Dependencies.git /src
-
-Now you're ready to start compiling:
-
-    cd /src/macosx
-    make
-
-This will take some time - anywhere from 20 minutes to an hour depending on how many processors you have.  Each package will get compiled with -j2, you can change that by editing the Makefile.  You can compile *different packages* in parallel by passing -j when you call make, but I sometimes get the dependencies wrong so it might not always work.
+`docker run -i -t clementine/mac /bin/bash`
 
 ## Clementine
 
-The version of clang/libc++ shipped by Apple has a bug causing an infinite loop in Clementine. You can download a working version of clang (3.4+) from [llvm.org](http://llvm.org/releases/download.html). To make cmake use it:
-
-    export CC=clang
-    export CXX=clang++
-    export PATH=/path/to/clang-3.4/bin:$PATH
-
 Compile Clementine:
 
+    git clone https://github.com/clementine-player/Clementine
+    cd /Clementine
     mkdir bin
     cd bin
-    PKG_CONFIG_PATH=/target/lib/pkgconfig:/usr/local/Library/Homebrew/pkgconfig cmake .. \
-        -DCMAKE_OSX_ARCHITECTURES=x86_64 \
-        -DBOOST_ROOT=/target \
-        -DPROTOBUF_LIBRARY=/target/lib/libprotobuf.dylib \
-        -DPROTOBUF_INCLUDE_DIR=/target/include/ \
-        -DPROTOBUF_PROTOC_EXECUTABLE=/target/bin/protoc \
-        -DSPOTIFY=/target/libspotify.framework \
-        -DGLEW_INCLUDE_DIRS=/target/include \
-        -DGLEW_LIBRARIES=/target/lib/libGLEW.dylib \
-        -DLASTFM_INCLUDE_DIRS=/target/include/ \
-        -DLASTFM_LIBRARIES=/target/lib/liblastfm.dylib \
-        -DFFTW3_DIR=/target \
-        -DCMAKE_INCLUDE_PATH=/target/include \
-        -DCMAKE_LIBRARY_PATH=/target/lib \
-        -DQT_QMAKE_EXECUTABLE=/target/bin/qmake
-    make
+    PATH=$PATH:/target/bin PKG_CONFIG_PATH=/target/lib/pkgconfig cmake .. \
+    -DCMAKE_TOOLCHAIN_FILE=/src/macosx/Toolchain-Darwin.cmake \
+    -DCMAKE_OSX_ARCHITECTURES=x86_64 \
+    -DQT_HEADERS_DIR=/target/include \
+    -DQT_LIBRARY_DIR=/target/lib \
+    -DQT_BINARY_DIR=/target/bin \
+    -DQT_USE_FRAMEWORKS=ON \
+    -DCMAKE_CFLAGS="-m64 -I/target/include --stdlib=libc++ -Qunused-arguments -isysroot /Developer/SDKs/MacOSX10.10.sdk" \
+    -DCMAKE_CXX_FLAGS="-m64 -I/target/include --stdlib=libc++ -Qunused-arguments -isysroot /Developer/SDKs/MacOSX10.10.sdk" \
+    -DCMAKE_EXE_LINKER_FLAGS="-Wl,-syslibroot,/Developer/SDKs/MacOSX10.10.sdk -m64 -L/target/lib -lc++" \
+    -DQT_MKSPECS_DIR=/target/mkspecs \
+    -DSPOTIFY=/target/libspotify.framework \
+    -DQT_QMAKE_EXECUTABLE=/target/bin/qmake
 
 If you wish to have debug symbols, also add:
 
@@ -79,3 +41,5 @@ Copy icon file and resources:
 Create a `.dmg` disk image:
 
     make dmg
+
+You can use `docker cp` to extract the final disk image.
