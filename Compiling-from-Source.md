@@ -52,12 +52,12 @@ On Ubuntu (and probably Debian) you can install everything you need with:
 
 On Fedora:
 
-    su -c "yum install gcc-c++ liblastfm-devel taglib-devel gettext boost-devel \
+    su -c "dnf install gcc-c++ liblastfm-devel taglib-devel gettext boost-devel \
         qt-devel cmake gstreamer1-devel gstreamer1-plugins-base-devel glew-devel \
         libgpod-devel qjson-devel libplist-devel \
-        usbmuxd-devel libmtp-devel protobuf-devel protobuf-compiler cryptopp-devel \
+        libusbmuxd-devel libmtp-devel protobuf-devel protobuf-compiler cryptopp-devel \
         libcdio-devel fftw-devel sparsehash-devel sqlite-devel \
-        pulseaudio-libs-devel libqtwebkit-dev sha2-devel libchromaprint-dev qca-devel"
+        pulseaudio-libs-devel sha2-devel libchromaprint-devel qca-devel"
 
 You can also optionally install ccache, to speed up compilation in some cases.
 On Ubuntu:
