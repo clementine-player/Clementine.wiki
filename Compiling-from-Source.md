@@ -48,7 +48,7 @@ On Ubuntu (and probably Debian) you can install everything you need with:
         libusbmuxd-dev libmtp-dev libcdio-dev \
         protobuf-compiler libprotobuf-dev libcrypto++-dev \
         libfftw3-dev libsparsehash-dev libsqlite3-dev libpulse-dev \
-        libqtwebkit-dev libechonest-dev libchromaprint-dev libqca2-dev
+        libqtwebkit-dev libchromaprint-dev libqca2-dev
 
 On Fedora:
 
