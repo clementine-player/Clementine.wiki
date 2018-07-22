@@ -4,6 +4,6 @@
 
 - **Slackware** a build script maintained by David Woodfall is available from [slackbuilds.org.](http://slackbuilds.org/repository/14.1/audio/clementine/)
 
-- for **Archlinux**, a `$ pacman -S clementine` will suffice, or for lastest svn snapshot it's [available](http://aur.archlinux.org/packages.php?ID=34981) in AUR or just `$ yaourt -S clementine-git`
+- for **Archlinux**, a `$ pacman -S clementine` will suffice. The latest development versions are available in AUR as [clementine-git](https://aur.archlinux.org/packages/clementine-git/) (master branch) and [clementine-qt5-git](https://aur.archlinux.org/packages/clementine-qt5-git/) (qt5 branch).
 
 - **openSUSE** packages are [available.](http://software.opensuse.org/download.html?project=multimedia:apps&package=clementine)
