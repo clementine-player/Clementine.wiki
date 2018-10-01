@@ -6,7 +6,7 @@ If you're not familiar with Docker, start [here](https://docs.docker.com/engine/
 
 ## Starting the docker container
 
-`docker run -i -t clementine/mac /bin/bash`
+`docker run -i -t clementine/mac:1.2 /bin/bash`
 
 ## Clementine
 
