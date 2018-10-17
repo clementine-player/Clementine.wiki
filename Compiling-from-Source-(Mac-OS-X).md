@@ -42,7 +42,7 @@ Create a `.dmg` disk image:
 
     make dmg
 
-You can use `docker cp` to extract the final disk image. `docker ps` will show your containers:
+You can use `docker cp` to extract the final disk image. `docker ps` will show your containers: (run from Host)
 
 `docker ps`
 
