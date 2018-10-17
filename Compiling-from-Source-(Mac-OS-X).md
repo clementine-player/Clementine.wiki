@@ -45,4 +45,5 @@ Create a `.dmg` disk image:
 You can use `docker cp` to extract the final disk image. `docker ps` will show your containers:
 
 `docker ps`
+
 `docker cp wonderful_villani:/Clementine/bin/clementine-1.3.1-500-g9eb92ee.dmg ./clementine.dmg`
