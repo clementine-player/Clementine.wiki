@@ -1,4 +1,5 @@
 ```
+xcode-select --install
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew install glib pkgconfig cmake boost protobuf protobuf-c qt cryptopp gettext
 brew install sqlite --with-fts
