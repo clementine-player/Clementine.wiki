@@ -1,0 +1,1 @@
+https://flathub.org/apps/details/org.clementine_player.Clementine
