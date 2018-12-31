@@ -28,7 +28,8 @@ Compile Clementine:
     -DCMAKE_EXE_LINKER_FLAGS="-Wl,-syslibroot,/Developer/SDKs/MacOSX10.10.sdk -m64 -L/target/lib -lc++" \
     -DQT_MKSPECS_DIR=/target/mkspecs \
     -DSPOTIFY=/target/libspotify.framework \
-    -DQT_QMAKE_EXECUTABLE=/target/bin/qmake
+    -DQT_QMAKE_EXECUTABLE=/target/bin/qmake \
+    -DQT_MAC_USE_COCOA=ON
 
 If you wish to have debug symbols, also add:
 
