@@ -17,6 +17,6 @@ git clone https://github.com/clementine-player/Clementine
 cd Clementine
 git checkout qt5
 cd bin
-cmake .. -DQT_MAC_USE_COCOA=ON -DENABLE_VISUALISATIONS=OFF -DUSE_BUNDLE=OFF
+cmake .. -DENABLE_VISUALISATIONS=OFF -DUSE_BUNDLE=OFF
 make -j8
 ```
