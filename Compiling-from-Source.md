@@ -43,7 +43,7 @@ On Ubuntu (and probably Debian) you can install everything you need with:
 
     sudo apt-get install liblastfm-dev libtag1-dev gettext libboost-dev \
         libboost-serialization-dev libqt4-dev qt4-dev-tools libqt4-opengl-dev \
-        cmake libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev \
+        cmake g++ libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev \
         libglew1.5-dev libqjson-dev libgpod-dev libplist-dev \
         libusbmuxd-dev libmtp-dev libcdio-dev \
         protobuf-compiler libprotobuf-dev libcrypto++-dev \
