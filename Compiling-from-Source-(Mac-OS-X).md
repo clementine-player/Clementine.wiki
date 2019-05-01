@@ -12,7 +12,7 @@ If you're not familiar with Docker, start [here](https://docs.docker.com/engine/
 
 Compile Clementine:
 
-    git clone https://github.com/clementine-player/Clementine
+    git clone --depth 1 https://github.com/clementine-player/Clementine
     cd /Clementine
     mkdir bin
     cd bin
