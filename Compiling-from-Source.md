@@ -52,7 +52,7 @@ On Ubuntu (and probably Debian) you can install everything you need with:
 
 On Fedora:
 
-    su -c "dnf install gcc-c++ liblastfm-devel taglib-devel gettext boost-devel \
+    su -c "dnf install make gcc-c++ liblastfm-devel taglib-devel gettext boost-devel \
         qt-devel cmake gstreamer1-devel gstreamer1-plugins-base-devel glew-devel \
         libgpod-devel qjson-devel libplist-devel \
         libusbmuxd-devel libmtp-devel protobuf-devel protobuf-compiler cryptopp-devel \
