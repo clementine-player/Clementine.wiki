@@ -1,1 +1,0 @@
-![](https://www.sonikvibe.com/storage/branding_media/4frAdZr2IIcO2BdySfC95cPNx4C9DOFODdZXlqGj.png)
