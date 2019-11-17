@@ -1,6 +1,6 @@
 ### Compiling and installing Clementine
 
- * [Compiling from source](https://github.com/clementine-player/Clementine/wiki/Compiling-from-Source)
+ * [Compiling from source (Linux)](https://github.com/clementine-player/Clementine/wiki/Compiling-from-source-(Linux))
  * [Compiling from Source (macOS)](https://github.com/clementine-player/Clementine/wiki/Compiling-from-source-(macOS))
  * [Compiling from Source (Windows)](https://github.com/clementine-player/Clementine/wiki/Compiling-from-Source-%28Windows%29)
  * [Third party packages](https://github.com/clementine-player/Clementine/wiki/Other-Downloads)
