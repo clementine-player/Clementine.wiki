@@ -58,7 +58,6 @@ On Fedora:
 
     sudo dnf install --assumeyes \
       git cmake glib glibc gcc-c++ gettext \
-      desktop-file-utils libappstream-glib hicolor-icon-theme \
       dbus-devel boost-devel protobuf-devel protobuf-compiler sqlite-devel \
       alsa-lib-devel pulseaudio-libs-devel libnotify-devel \
       qt5-devel qt5-qtbase-devel qt5-qtx11extras-devel qt5-qttools-devel \
