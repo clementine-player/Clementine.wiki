@@ -32,11 +32,6 @@ You need CMake and the development packages for these libraries:
 * libsparsehash (optional, for Google Drive/Dropbox/Box/Skydrive support)
 * libpulse (optional, for choosing output devices)
 
-On Precise (12.04) or older you'll need to add a PPA to get packages for gstreamer 1.0:
-
-    sudo add-apt-repository ppa:gstreamer-developers/ppa
-    sudo apt-get update
-
 On Ubuntu (and probably Debian) you can install everything you need with:
 
     sudo apt-get install -y cmake g++ git gettext \
