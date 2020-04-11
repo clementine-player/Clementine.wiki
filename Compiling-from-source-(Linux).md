@@ -52,7 +52,7 @@ On Ubuntu (and probably Debian) you can install everything you need with:
 On Fedora:
 
     sudo dnf install --assumeyes \
-      git cmake glib glibc gcc-c++ gettext \
+      @development-tools git cmake glib glibc gcc-c++ gettext \
       dbus-devel boost-devel protobuf-devel protobuf-compiler sqlite-devel \
       alsa-lib-devel pulseaudio-libs-devel libnotify-devel \
       qt5-devel qt5-qtbase-devel qt5-qtx11extras-devel qt5-qttools-devel \
