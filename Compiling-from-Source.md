@@ -1,1 +1,1 @@
-[Continue here](https://github.com/clementine-player/Clementine/wiki)
+[Continue...](https://github.com/clementine-player/Clementine/wiki)
