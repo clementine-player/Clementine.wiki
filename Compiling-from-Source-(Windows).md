@@ -8,9 +8,11 @@ It's perfectly fine to compile Clementine on a real Ubuntu system, but you will 
 
     sudo apt-get install debootstrap schroot
     sudo debootstrap --variant=buildd --arch i386 precise /var/chroot/mingw http://archive.ubuntu.com/ubuntu/
+    sudo mkdir /var/chroot/mingw/etc
     sudo cp /etc/{passwd,shadow,group,sudoers} /var/chroot/mingw/etc/
     sudo sh -c "echo /proc /var/chroot/mingw/proc none rbind 0 0 >> /etc/fstab"
     sudo sh -c "echo mingw > /var/chroot/mingw/etc/debian_chroot"
+    sudo mkdir /var/chroot/mingw/proc
     sudo mount /var/chroot/mingw/proc
 
 Edit `/var/chroot/mingw/etc/apt/sources.list` and add the `universe restricted multiverse` repositories.
