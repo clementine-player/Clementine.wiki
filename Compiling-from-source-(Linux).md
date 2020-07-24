@@ -48,7 +48,7 @@ On Ubuntu (and probably Debian) you can install everything you need with:
                     libcdio-dev libmtp-dev libgpod-dev libplist-dev libusbmuxd-dev \
                     liblastfm5-dev
 
-On Ubuntu / Mint, you also need:
+On Ubuntu / Mint, you may also need:
 
     sudo apt-get install -y libqt5opengl5-dev
 
