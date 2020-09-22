@@ -2,7 +2,8 @@
 xcode-select --install
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew install glib pkgconfig cmake boost protobuf protobuf-c qt cryptopp gettext gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly gst-plugins-libav
-brew install https://raw.githubusercontent.com/tomahawk-player/homebrew-tomahawkqt5/master/liblastfm.rb
+brew tap tomahawk-player/homebrew-tomahawkqt5
+brew install tomahawk-player/homebrew-tomahawkqt5/liblastfm
 sudo ln -s /usr/local/include/lastfm /usr/local/include/lastfm5
 export Qt5_DIR=/usr/local/opt/qt5/lib/cmake
 export Qt5LinguistTools_DIR=/usr/local/Cellar/qt/5.11.2/lib/cmake/Qt5LinguistTools
