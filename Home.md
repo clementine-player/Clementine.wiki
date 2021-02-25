@@ -19,3 +19,6 @@
 
 ### ToDo ###
 * [sobkas](https://github.com/clementine-player/Clementine/wiki/ToDo-by-sobkas)
+
+## Scripts ### 
+ * [soundcloud] shell script to extract RSS feed 
