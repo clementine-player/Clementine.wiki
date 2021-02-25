@@ -18,7 +18,7 @@
  * [Frequently asked questions (FAQ)](https://github.com/clementine-player/Clementine/wiki/Frequently-asked-questions)
 
 ### ToDo ###
-* [sobkas](https://github.com/clementine-player/Clementine/wiki/ToDo-by-sobkas)
+ * [sobkas](https://github.com/clementine-player/Clementine/wiki/ToDo-by-sobkas)
 
 ## Scripts ### 
- * [soundcloud]
+ * [soundcloud](https://soundcloud.com)
