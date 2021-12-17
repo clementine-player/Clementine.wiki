@@ -1,4 +1,4 @@
-[Official Clementine downloads](http://www.clementine-player.org/downloads) are available for Debian, Ubuntu, Fedora, Windows and Mac OS X.  The packages listed below have been provided by third parties for other distributions.  If you'd like to have your own package added to this list then please leave a link in the comments section.
+[Official Clementine downloads](https://linkify.me/FKuEy8X) are available for Debian, Ubuntu, Fedora, Windows and Mac OS X.  The packages listed below have been provided by third parties for other distributions.  If you'd like to have your own package added to this list then please leave a link in the comments section.
 
 ## Third party downloads
 
