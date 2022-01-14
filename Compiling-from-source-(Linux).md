@@ -81,7 +81,7 @@ If bin directory doesn't exist you might want to create it.
 
     cd bin
     cmake ../
-    make
+    make -j8
     sudo make install
 
 If you wish to have debug symbols, use
@@ -92,4 +92,4 @@ instead of
 
     cmake ../
 
-It's a good idea to run cmake from a **separate build directory**. There's a `bin` directory provided for you. This is a good idea because it avoids cluttering the source directories with generated files, and it lets you completely wipe the build files with `rm -rf bin/*`.
+It's a good idea to run cmake from a **separate build directory** like demonstrated above because it avoids cluttering the source directories with generated files, and it lets you completely wipe the build files with `rm -rf bin/*`. There's an empty `bin` directory provided for you already for this purpose.
