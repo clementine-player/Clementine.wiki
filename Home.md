@@ -20,5 +20,3 @@
 ### ToDo ###
  * [sobkas](https://github.com/clementine-player/Clementine/wiki/ToDo-by-sobkas)
 
-## Scripts ### 
- * [soundcloud](https://soundcloud.com)
