@@ -9,11 +9,11 @@ For now this guide only works on **Linux**.
 ## Details
 
 - Download the [latest stable version of wiimotedev-daemon](http://code.google.com/p/wiimotedev/downloads/list)
-- Extract the tarball and compile and install wiimotedev.  Swap `ubuntu` below for your distro: either `debian`, `gentoo`, `slackware`, or `ubuntu`.
+- Extract the tarball and compile and install wiimotedev.  Swap `ubuntu` below for your distro: either `debian`, `gentoo`, `slackware`, or `ubuntu`. Swap 
 
 ```sh
-    tar -xvf wiimotedev-daemon-stable_1.2.tar.bz2
-    cd wiimotedev-wiimotedev-daemon/
+    tar -xvf wiimotedev-project-1.4.4.tar.xz
+    cd wiimotedev-project/
     cmake . -DDISTRO=ubuntu -DCMAKE_INSTALL_PREFIX=/usr
     make
     sudo make install
