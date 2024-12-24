@@ -6,4 +6,5 @@ So, if you exit Clementine and run the commands below, it'll rebuild the databas
 ```
 rm ~/.config/Clementine/clementine.db
 rm ~/.config/Clementine/clementine.db.bak
+rm ~/.config/Clementine/jamendo.db
 ```
