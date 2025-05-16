@@ -1,9 +1,7 @@
-[Official Clementine downloads](https://linkify.me/FKuEy8X) are available for Debian, Ubuntu, Fedora, Windows and Mac OS X.  The packages listed below have been provided by third parties for other distributions.  If you'd like to have your own package added to this list then please leave a link in the comments section.
+[Official Clementine downloads](https://github.com/clementine-player/Clementine/releases) are available for Debian, Ubuntu, Fedora, and Windows ~~and Mac OS X.~~ If you are on Linux, using the package available from your distro's package manager is preferable, since the distro maintainers will have customized Clementine to work with your distro. The packages listed below have been provided by third parties for other distributions.  If you'd like to have your own package added to this list then please submit an edit to this wiki page.
 
 ## Third party downloads
 
-- **Slackware** a build script maintained by David Woodfall is available from [slackbuilds.org.](http://slackbuilds.org/repository/14.1/audio/clementine/)
-
-- for **Archlinux**, a `$ pacman -S clementine` will suffice. The latest development versions are available in AUR as [clementine-git](https://aur.archlinux.org/packages/clementine-git/) (master branch).
-
-- **openSUSE** packages are [available.](http://software.opensuse.org/download.html?project=multimedia:apps&package=clementine)
+- **Slackware** [slackbuilds.org](https://slackbuilds.org/result/?search=clementine)
+- **Arch Linux** `$ pacman -S clementine` or in the AUR as [clementine-git](https://aur.archlinux.org/packages/clementine-git/)
+- **openSUSE** [software.opensuse.org](http://software.opensuse.org/download.html?project=multimedia:apps&package=clementine)
