@@ -5,3 +5,4 @@
 - **Slackware** [slackbuilds.org](https://slackbuilds.org/result/?search=clementine)
 - **Arch Linux** `$ pacman -S clementine` or in the AUR as [clementine-git](https://aur.archlinux.org/packages/clementine-git/)
 - **openSUSE** [software.opensuse.org](http://software.opensuse.org/download.html?project=multimedia:apps&package=clementine)
+- **Rocky Linux** - [alonid's copr](https://copr.fedorainfracloud.org/coprs/alonid/clementine/).
