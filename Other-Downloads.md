@@ -1,4 +1,4 @@
-[Official Clementine downloads](https://github.com/clementine-player/Clementine/releases) are available for Debian, Ubuntu, Fedora, and Windows ~~and Mac OS X.~~ If you are on Linux, using the package available from your distro's package manager is preferable, since the distro maintainers will have customized Clementine to work with your distro. The packages listed below have been provided by third parties for other distributions.  If you'd like to have your own package added to this list then please submit an edit to this wiki page.
+[Official Clementine downloads](https://github.com/clementine-player/Clementine/releases) are available for Debian, Ubuntu, Fedora, and Windows and macOS. If you are on Linux, using the package available from your distro's package manager is preferable, since the distro maintainers will have customized Clementine to work with your distro. The packages listed below have been provided by third parties for other distributions.  If you'd like to have your own package added to this list then please submit an edit to this wiki page.
 
 ## Third party downloads
 
