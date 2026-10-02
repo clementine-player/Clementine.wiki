@@ -1,123 +1,127 @@
-## Overview
+These instructions follow the `build_mingw` job in [`.github/workflows/all.yml`](https://github.com/clementine-player/Clementine/blob/master/.github/workflows/all.yml), which builds the official Windows installer on a `windows-latest` runner. If they stop working, check that file: it is the source of truth.
 
-The method described here uses [MinGW](https://linkify.me/7S5tOFD) to cross-compile from an Ubuntu host system.
+Clementine is built natively on Windows with [MSYS2](https://www.msys2.org/)'s **CLANG64** environment: clang, lld and libc++, linking against the Universal C Runtime. It's 64-bit only.
 
-## Making a chroot
+## 1. Install MSYS2
 
-It's perfectly fine to compile Clementine on a real Ubuntu system, but you will end up installing files all over your system so it might be preferable to set up a *chroot* first.  Full instructions can be found on the [DebootstrapChroot](https://wiki.ubuntu.com/DebootstrapChroot) page on the Ubuntu wiki, but here's an outline:
+Install MSYS2 from [msys2.org](https://www.msys2.org/), then open the **MSYS2 CLANG64** shell from the Start menu. Run every command below in that shell unless it says otherwise, and bring MSYS2 up to date first:
 
-    sudo apt-get install debootstrap schroot
-    sudo debootstrap --variant=buildd --arch i386 precise /var/chroot/mingw http://archive.ubuntu.com/ubuntu/
-    sudo mkdir /var/chroot/mingw/etc
-    sudo cp /etc/{passwd,shadow,group,sudoers} /var/chroot/mingw/etc/
-    sudo sh -c "echo /proc /var/chroot/mingw/proc none rbind 0 0 >> /etc/fstab"
-    sudo sh -c "echo mingw > /var/chroot/mingw/etc/debian_chroot"
-    sudo mkdir /var/chroot/mingw/proc
-    sudo mount /var/chroot/mingw/proc
+```
+pacman -Syu
+```
 
-Edit `/var/chroot/mingw/etc/apt/sources.list` and add the `universe restricted multiverse` repositories.
+If it closes the shell to finish updating, open the CLANG64 shell again and run `pacman -Syu` once more.
 
-    deb http://archive.ubuntu.com/ubuntu precise universe
-    deb http://archive.ubuntu.com/ubuntu precise restricted
-    deb http://archive.ubuntu.com/ubuntu precise multiverse
+## 2. Install the dependencies
 
-Now edit `/etc/schroot/schroot.conf` and add the following section at the bottom:
+```
+pacman -S --needed \
+  base-devel git \
+  mingw-w64-clang-x86_64-toolchain \
+  mingw-w64-clang-x86_64-cmake \
+  mingw-w64-clang-x86_64-ninja \
+  mingw-w64-clang-x86_64-ntldd \
+  mingw-w64-clang-x86_64-pkgconf \
+  mingw-w64-clang-x86_64-qt6-base \
+  mingw-w64-clang-x86_64-qt6-5compat \
+  mingw-w64-clang-x86_64-qt6-tools \
+  mingw-w64-clang-x86_64-qt6-svg \
+  mingw-w64-clang-x86_64-taglib \
+  mingw-w64-clang-x86_64-boost \
+  mingw-w64-clang-x86_64-protobuf \
+  mingw-w64-clang-x86_64-sqlite3 \
+  mingw-w64-clang-x86_64-glew \
+  mingw-w64-clang-x86_64-fftw \
+  mingw-w64-clang-x86_64-chromaprint \
+  mingw-w64-clang-x86_64-libcdio \
+  mingw-w64-clang-x86_64-sparsehash \
+  mingw-w64-clang-x86_64-gettext \
+  mingw-w64-clang-x86_64-gstreamer \
+  mingw-w64-clang-x86_64-gst-plugins-base \
+  mingw-w64-clang-x86_64-gst-plugins-good \
+  mingw-w64-clang-x86_64-gst-plugins-bad \
+  mingw-w64-clang-x86_64-gst-plugins-ugly \
+  mingw-w64-clang-x86_64-gst-libav
+```
 
-    [mingw]
-    description=MinGW build environment
-    directory=/var/chroot/mingw
-    groups=chroot
-    personality=linux32
+For MTP device support, also install `mingw-w64-clang-x86_64-libmtp`. Without it, CMake just turns MTP support off. iPod support isn't available: libgpod isn't packaged for CLANG64. `mingw-w64-clang-x86_64-ccache` is optional, and speeds up rebuilds.
 
-Ubuntu Trusty (on the host OS - the one with the schroot binary) and above don't create a `chroot` group by default.  You might need to create this group and add yourself to it:
+## 3. Get the source
 
-    sudo groupadd -r chroot
-    sudo usermod -a -G chroot $USER
-    newgrp chroot
+```
+git clone https://github.com/clementine-player/Clementine.git
+cd Clementine
+```
 
-You can now log into your chroot by running `schroot -c mingw`.  Follow the rest of this guide inside the chroot.
+### (Optional) Download visualisation presets
 
-## Installing the build tools
+Without presets, the projectM visualisations fall back to a single built-in preset. To include the same presets as the release builds:
 
-    apt-get update
-    apt-get install yasm cmake qt4-dev-tools stow unzip autoconf libtool \
-        bison flex pkg-config gettext libglib2.0-dev intltool wine git-core \
-        sudo texinfo wget
+```
+PRESETS_SHA=0180df21f5e0bd39b9060cc5de420ed2f1f9e509
+git init -q 3rdparty/libprojectm/presets-cream
+git -C 3rdparty/libprojectm/presets-cream fetch -q --depth=1 \
+  https://github.com/projectM-visualizer/presets-cream-of-the-crop.git \
+  "$PRESETS_SHA"
+git -C 3rdparty/libprojectm/presets-cream checkout -q FETCH_HEAD
+rm -rf 3rdparty/libprojectm/presets-cream/.git
+```
 
-Install natty's version of libtool from http://old-releases.ubuntu.com/ubuntu/pool/main/libt/libtool/ (get version 2.2.6b)
+## 4. Build
 
-    wget http://old-releases.ubuntu.com/ubuntu/pool/main/libt/libtool/libtool_2.2.6b-2ubuntu1_i386.deb
-    dpkg -i libtool_2.2.6b-2ubuntu1_i386.deb
+```
+cd bin
+cmake .. -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build .
+```
 
-## Installing the compiler
+This builds `bin/clementine.exe`. In the CLANG64 shell, where MSYS2's libraries are on the path, you can run it from there:
 
-We use mingw-w64 to compile Clementine.  Download the latest version from [SourceForge](https://linkify.me/7S5tOFD) (mingw-w32-bin_i686-linux_20130523.tar.bz2 at the time of writing)
+```
+./clementine.exe
+```
 
-Extract it inside the chroot to the **/mingw** directory, and then put it on your `$PATH`:
+## 5. (Optional) Make the installer
 
-    cd /
-    mkdir mingw
-    cd mingw
-    tar -xvf mingw-w32-bin_i686-linux_20130523.tar.bz2
-    chmod +rx /root
-    
-    export PATH=$PATH:/mingw/bin
+To run Clementine outside MSYS2, or to make an installer, gather the program, its Qt and GStreamer plugins, and every DLL they need in `dist/windows`, as CI does. From the source directory:
 
-## Setting up wine
+```
+cd dist/windows
+cp ../../bin/*.exe ../../bin/projectm-presets.rcc .
 
-You have to do this each time you restart if you're using a chroot, it registers .exe files as being executable:
+mkdir -p platforms styles imageformats tls gio-modules gstreamer-plugins
+cp /clang64/share/qt6/plugins/platforms/qwindows.dll platforms/
+cp /clang64/share/qt6/plugins/styles/qmodernwindowsstyle.dll styles/
+cp /clang64/share/qt6/plugins/imageformats/{qgif,qjpeg,qsvg}.dll imageformats/
+cp /clang64/share/qt6/plugins/tls/qschannelbackend.dll tls/
+cp /clang64/lib/gio/modules/libgiognutls.dll gio-modules/
+cp /clang64/lib/gstreamer-1.0/*.dll gstreamer-plugins/
 
-    mount binfmt_misc -t binfmt_misc /proc/sys/fs/binfmt_misc 
-    echo ':DOSWin:M::MZ::/usr/bin/wine:' > /proc/sys/fs/binfmt_misc/register
+# Every DLL from /clang64/bin that the program or its plugins load
+for f in *.exe platforms/*.dll styles/*.dll imageformats/*.dll tls/*.dll \
+    gio-modules/*.dll gstreamer-plugins/*.dll; do
+  ntldd -R "$f"
+done | grep '=>' | awk '{print $3}' | grep -i 'clang64[\\/]bin[\\/]' \
+  | sed 's/^.*[\\/]//' | sort -u | while read -r dll; do
+  cp -n "/clang64/bin/$dll" .
+done
+```
 
-## Compiling dependencies
+The DLLs are found from the binaries themselves, rather than listed by name, because MSYS2's package versions change with every update. The plugins are included in the search because a plugin can need a DLL that nothing else uses. If it's missing, GStreamer silently drops that one plugin.
 
-I've gathered up all the source packages that are required for Clementine and put them on Google Drive.  There's a Makefile that downloads and builds them all in git.  You can [browse the build system here](https://github.com/clementine-player/Dependencies) and [the packages themselves here](https://googledrive.com/host/0BxtNs9Rdrjl3U3JtOW5oQ2ctb0k/Build%20dependencies/).  We're going to check out the build system into `/src` (which downloads all the packages for you), and compile each package into `/target` (which is a symlink to `/usr/i586-mingw32msvc`).
+To check that the packaged app plays, run the same smoke test as CI:
 
-You can do all this as root, or as a normal user if you chown -R /src and /target.
+```
+./clementine.exe --play-and-exit 30 ../../tests/data/beep.mp3
+echo $?
+```
 
-If `/usr/i586-mingw32msvc` doesn't exists, just create it.
+Exit code `0` means the file played.
 
-    mkdir /usr/i586-mingw32msvc
-    ln -s /usr/i586-mingw32msvc /target
-    
-    mkdir /src /target/stow /target/bin
-    ln -s /mingw/i686-w64-mingw32/lib/libgcc_s_sjlj-1.dll /target/bin/
-    
-    git clone https://github.com/clementine-player/Dependencies.git /src
+The installer is made with [NSIS](https://nsis.sourceforge.io/). Install it, then, from a Windows command prompt or PowerShell (not the MSYS2 shell) in `dist\windows`:
 
-Now you're ready to start compiling:
+```
+makensis clementine.nsi
+```
 
-    cd /src/windows
-    make
-
-This will take some time - anywhere from 20 minutes to an hour depending on how many processors you have.  Each package will get compiled with -j8, you can change that by editing the Makefile.  You can compile *different packages* in parallel by passing -j when you call make, but we sometimes get the dependencies wrong so it might not always work.
-
-When it's done there will be a `/src/windows/clementine-deps` folder with all the .dlls that get bundled with Clementine.
-
-## Compiling Clementine
-
-Now that we've got all the dependencies this is quite simple:
-
-    git clone https://github.com/clementine-player/Clementine.git clementine-player
-    cd clementine-player/bin
-    PKG_CONFIG_LIBDIR=/target/lib/pkgconfig \
-        cmake .. \
-        -DCMAKE_TOOLCHAIN_FILE=/src/Toolchain-mingw32.cmake \
-        -DQT_HEADERS_DIR=/target/include \
-        -DQT_LIBRARY_DIR=/target/bin \
-        -DPROTOBUF_PROTOC_EXECUTABLE=/target/bin/protoc
-    make
-
-If you're lucky there should be a `bin/clementine.exe`
-
-## Making the installer
-
-Creating the windows installer requires nsis:
-
-    sudo apt-get install nsis
-
-    cd clementine-player/dist/windows
-    ln -s /src/windows/clementine-deps/* .
-    ln -s ../../bin/clementine*.exe .
-    makensis clementine.nsi
+CMake wrote `clementine.nsi` there when you configured the build. It makes `ClementineSetup-<version>.exe` in the same directory.

@@ -2,7 +2,7 @@
 
 You probably don't need to compile Clementine yourself. [We already provide downloads](http://www.clementine-player.org/downloads) for Debian, Ubuntu, Fedora, Windows and macOS. If you don't want to use one of the above packages, or you want to compile the latest version of Clementine from git, then read on.
 
-The instructions below are for Linux. Compiling for [Windows](https://github.com/clementine-player/Clementine/wiki/Compiling-from-Source-(Windows)) or [macOS](https://github.com/clementine-player/Clementine/wiki/Compiling-from-Source-(macOS)) is a little more complicated.
+The instructions below are for Linux. The Ubuntu and Fedora package lists follow the `test` and Fedora jobs in [`.github/workflows/all.yml`](https://github.com/clementine-player/Clementine/blob/master/.github/workflows/all.yml), which build Clementine on every change. If they stop working, check that file: it is the source of truth. Compiling for [Windows](https://github.com/clementine-player/Clementine/wiki/Compiling-from-Source-(Windows)) or [macOS](https://github.com/clementine-player/Clementine/wiki/Compiling-from-Source-(macOS)) is a little more complicated.
 
 ## Prerequisites
 
@@ -12,9 +12,8 @@ You need CMake and the development packages for these libraries:
 * gettext
 * libgstreamer
 * libgstreamer-plugins-base
-* liblastfm-qt5
 * libglib2.0
-* Qt 5
+* Qt 6, with its Qt5Compat module
 * taglib
 * libfftw3
 * libchromaprint
@@ -27,47 +26,37 @@ You need CMake and the development packages for these libraries:
 * libmtp (optional, for MTP support)
 * libgio (optional, for various device support)
 * libcdio (optional, for CD support)
-* libspotify (optional, for Spotify support)
-* libcrypto++ (optional, for Spotify support)
+* libcrypto++
 * libsparsehash (optional, for Google Drive/Dropbox/Box/Skydrive support)
 * libpulse (optional, for choosing output devices)
 
-On Ubuntu (and probably Debian) you can install everything you need with:
+On Ubuntu:
 
-    sudo apt-get install -y cmake g++ git gettext \
-                    libglib2.0-dev libdbus-1-dev \
-                    libboost-dev libprotobuf-dev protobuf-compiler libsqlite3-dev sqlite3 libcrypto++-dev \
-                    libasound2-dev libpulse-dev libtag1-dev \
-                    qtbase5-dev qtbase5-dev-tools qtbase5-private-dev \
-                    libqt5core5a libqt5gui5 libqt5widgets5 libqt5concurrent5 libqt5network5 libqt5sql5 \
-                    libqt5x11extras5-dev libqt5dbus5 qttools5-dev \
-                    libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libgstreamer-plugins-good1.0-dev \
-                    gstreamer1.0-alsa gstreamer1.0-pulseaudio \
-                    libgstreamer1.0-0 libgstreamer-plugins-base1.0-0 libgstreamer-plugins-good1.0-0 libgstreamer-plugins-bad1.0-0 \
-                    libchromaprint-dev libfftw3-dev libsparsehash-dev libglew-dev \
-                    libcdio-dev libmtp-dev libgpod-dev libplist-dev libusbmuxd-dev \
-                    liblastfm5-dev
+    sudo apt-get install -y cmake g++ gettext git \
+                    libasound2-dev libboost-dev libboost-serialization-dev \
+                    libcdio-cdda2 libcdio-dev libchromaprint-dev libcrypto++-dev libdbus-1-dev \
+                    libfftw3-dev libgl1-mesa-dev libglew-dev libglx-dev libgpod-dev \
+                    libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev \
+                    gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad \
+                    libmtp-dev libplist-dev libprotobuf-dev protobuf-compiler libpulse-dev \
+                    libsparsehash-dev libsqlite3-dev libtag1-dev libusbmuxd-dev libx11-dev libxcb1-dev \
+                    qt6-base-dev qt6-base-private-dev qt6-l10n-tools qt6-tools-dev qt6-tools-dev-tools \
+                    libqt6core5compat6-dev libqt6opengl6-dev
 
-On Ubuntu / Mint, you may also need:
-
-    sudo apt-get install -y libqt5opengl5-dev
+Other recent Ubuntu and Debian releases need much the same packages.
 
 On Fedora:
 
     sudo dnf install --assumeyes \
-      @development-tools git cmake glib glibc gcc-c++ gettext \
-      dbus-devel boost-devel protobuf-devel protobuf-compiler sqlite-devel \
-      alsa-lib-devel pulseaudio-libs-devel libnotify-devel \
-      qt5-devel qt5-qtbase-devel qt5-qtx11extras-devel qt5-qttools-devel \
+      @development-tools gcc-c++ cmake git gettext pkgconfig \
+      alsa-lib-devel boost-devel cryptopp-devel dbus-devel fftw-devel glew-devel \
       gstreamer1-devel gstreamer1-plugins-base-devel \
-      libcdio-devel libgpod-devel libplist-devel libusbmuxd-devel libmtp-devel \
-      taglib-devel libchromaprint-devel fftw-devel liblastfm-qt5-devel glew-devel cryptopp-devel sparsehash-devel
+      libcdio-devel libchromaprint-devel libgpod-devel libmtp-devel libnotify-devel \
+      libX11-devel libxcb-devel mesa-libGL-devel \
+      protobuf-compiler protobuf-devel pulseaudio-libs-devel sparsehash-devel sqlite-devel taglib-devel \
+      qt6-linguist qt6-qt5compat-devel qt6-qtbase-devel qt6-qtbase-private-devel qt6-qttools-devel \
+      qtsingleapplication-qt6-devel qtsinglecoreapplication-qt6-devel
 
-
-On Arch:
-    
-    sudo pacman -S crypto++  desktop-file-utils glew gst-plugins-base-libs libmygpo-qt5 protobuf \
-      qt5-x11extras boost cmake git
 
 You can also optionally install ccache, to speed up compilation in some cases.
 On Ubuntu:
@@ -81,7 +70,7 @@ If bin directory doesn't exist you might want to create it.
 
     cd bin
     cmake ../
-    make -j8
+    make -j$(nproc)
     sudo make install
 
 If you wish to have debug symbols, use
