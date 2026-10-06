@@ -3,7 +3,7 @@
 ## Third party downloads
 
 - **Slackware** [slackbuilds.org](https://slackbuilds.org/result/?search=clementine)
-- **Arch Linux** `$ pacman -S clementine` or in the AUR as [clementine-git](https://aur.archlinux.org/packages/clementine-git/)
+- **Arch Linux** / **CachyOS** `$ pacman -S clementine` or in the AUR as [clementine-git](https://aur.archlinux.org/packages/clementine-git/)
 - **openSUSE** [software.opensuse.org](http://software.opensuse.org/download.html?project=multimedia:apps&package=clementine)
 - **Rocky Linux** - [alonid's copr](https://copr.fedorainfracloud.org/coprs/alonid/clementine/).
 - **NixOS** - [Nix packages](https://search.nixos.org/packages?channel=25.11&query=clementine&show=clementine)
